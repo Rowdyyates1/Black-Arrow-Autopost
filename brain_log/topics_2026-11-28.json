@@ -8,5 +8,15 @@
       "Pricing-tier qualification script as a standalone framework (score 62, too close to the already-shipped pricing-transparency qualification post)"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Step-by-step missed-call text-back demonstration (illustrative message sequence + CRM tagging)",
+    "score": 90,
+    "rejected": [
+      "Review-request text sequence demonstration (lower novelty, feature already touched by a prior reel)",
+      "CRM pipeline stage-tagging demonstration (less concrete, weaker single actionable tactic)",
+      "News-angle review-software roundup (no genuinely new, citable development found this cycle)"
+    ],
+    "category": "demonstrations_walkthroughs"
   }
 ]
