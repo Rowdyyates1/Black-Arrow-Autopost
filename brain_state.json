@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-07-18",
-      "category": "platform_promo",
-      "format": "reel"
-    },
-    {
-      "date": "2026-07-18",
       "category": "offers_lead_magnets",
       "format": "image"
     },
@@ -1999,9 +1994,14 @@
       "date": "2026-11-28",
       "category": "demonstrations_walkthroughs",
       "format": "carousel"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "education_informative",
+      "format": "reel"
     }
   ],
-  "site_hash": "a299e9c9ec4fc325",
+  "site_hash": "644441ad12cbc1bb",
   "eligibility_overrides": {},
   "memory": {}
 }

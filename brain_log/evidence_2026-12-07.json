@@ -1,0 +1,17 @@
+[
+  {
+    "format": "reel",
+    "class": "qualified_claim",
+    "disclosure": "Speed-to-lead's impact on close rate is a well-documented industry pattern, not a Black Arrow-verified client metric.",
+    "claims": [
+      {
+        "text": "Responding within 5 minutes significantly improves close rate compared to slower follow-up",
+        "status": "qualified"
+      },
+      {
+        "text": "Most service businesses take far longer than 5 minutes to respond",
+        "status": "qualified"
+      }
+    ]
+  }
+]
