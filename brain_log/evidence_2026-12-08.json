@@ -32,5 +32,24 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The Follow-Up Builder is a free tool at blackarrow.ltd/tools that generates a multi-day follow-up text sequence, no signup or card required",
+        "status": "verified"
+      },
+      {
+        "text": "Follow-up messages that only say 'just checking in' give the lead no new information and tend to get ignored",
+        "status": "qualified"
+      },
+      {
+        "text": "Most owners write one strong follow-up message and then let the lead go cold instead of continuing the sequence",
+        "status": "qualified"
+      }
+    ]
   }
 ]
