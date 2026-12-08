@@ -13,5 +13,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "qualified_third_party_citation",
+    "disclosure": "The 17% response-rate figure and the 5-minute close-rate pattern are drawn from widely cited third-party lead-response research, not Black Arrow's own client data.",
+    "claims": [
+      {
+        "text": "Black Arrow builds and runs four systems: acquisition, instant follow-up, CRM operations, and retention",
+        "status": "verified"
+      },
+      {
+        "text": "Industry research suggests only 17% of service businesses reply to a new lead within an hour",
+        "status": "rewritten"
+      },
+      {
+        "text": "Responding within 5 minutes can roughly double the close rate on that same lead, per third-party research",
+        "status": "rewritten"
+      }
+    ]
   }
 ]

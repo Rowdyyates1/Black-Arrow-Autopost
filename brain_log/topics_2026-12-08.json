@@ -9,5 +9,15 @@
       "Being busy isn't the same as being booked (too vague, low actionability)"
     ],
     "category": "contrarian_pov"
+  },
+  {
+    "chosen": "The Four Leak Points: a diagnostic framework mapping revenue loss to the four systems Black Arrow builds (acquisition, instant follow-up, CRM operations, retention), with a concrete self-audit for each",
+    "score": 91,
+    "rejected": [
+      "The Second Sale Framework (review/referral/reactivation as revenue multipliers) \u2014 overlaps too closely with prior reactivation and referral demonstrations",
+      "The One Call Rule (single point of contact accountability) \u2014 too close to the already-shipped one-owner accountability framework",
+      "The Follow-Up Window Audit \u2014 redundant with multiple prior speed-to-lead posts this cycle"
+    ],
+    "category": "authority_frameworks"
   }
 ]

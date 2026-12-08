@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-07-19",
-      "category": "third_party_research",
-      "format": "carousel"
-    },
-    {
-      "date": "2026-07-19",
       "category": "offers_lead_magnets",
       "format": "carousel"
     },
@@ -1999,6 +1994,11 @@
       "date": "2026-12-08",
       "category": "contrarian_pov",
       "format": "reel"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "authority_frameworks",
+      "format": "carousel"
     }
   ],
   "site_hash": "644441ad12cbc1bb",
