@@ -1,0 +1,13 @@
+[
+  {
+    "chosen": "Contrarian brand POV: growth isn't an ad-spend problem, it's an unworked database problem; reactivation is the first lever before raising spend",
+    "score": 88,
+    "rejected": [
+      "Reviews don't build trust anymore, response time does (too close to prior speed-to-lead stat posts)",
+      "Your front desk isn't broken, your system is (overlaps prior 'I already have someone answering' objection post)",
+      "More ad spend won't fix a leaky funnel (too close to prior ad-spend-envy reel)",
+      "Being busy isn't the same as being booked (too vague, low actionability)"
+    ],
+    "category": "contrarian_pov"
+  }
+]
