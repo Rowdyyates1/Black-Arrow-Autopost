@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "The Lead Ownership Map: assign a named owner, backup, response ceiling, and escalation path to every lead channel",
+    "score": 88,
+    "rejected": [
+      "The Lead Temperature Ladder for prioritizing follow-up effort (too close to prior ladder/stage frameworks)",
+      "A 3-list lead audit (this week / follow-up / dead) (overlaps with prior segmentation model)",
+      "A compounding follow-up window chart (overlaps with prior decay-curve framework)"
+    ],
+    "category": "authority_frameworks"
+  }
+]
