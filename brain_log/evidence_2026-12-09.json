@@ -32,5 +32,20 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "third_party_research",
+    "disclosure": "Figures cited from a named 2026 speed-to-lead benchmark report tracking 573 businesses; percentages reported as published.",
+    "claims": [
+      {
+        "text": "Companies with a defined SLA respond within 15 minutes at nearly twice the rate of those without one: 54.9% versus 29.5%",
+        "status": "qualified"
+      },
+      {
+        "text": "a written, enforced response-time standard is more reliable than an informal goal",
+        "status": "qualified"
+      }
+    ]
   }
 ]

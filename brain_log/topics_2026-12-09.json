@@ -18,5 +18,15 @@
       "The best salesperson you have isn't a person (too close to the already-shipped hire-vs-automate contrarian post)"
     ],
     "category": "contrarian_pov"
+  },
+  {
+    "chosen": "Blazeo's 2026 speed-to-lead benchmark (573 businesses) found written-SLA companies hit their 15-minute response goal nearly 2x as often (54.9% vs 29.5%) as companies without a defined standard, reframed as the enforcement gap automated follow-up closes.",
+    "score": 88,
+    "rejected": [
+      "Clay's Sept 2026 test (96% of companies never phone leads, 15-24h average speed to lead) \u2014 too close to prior missed-call/phone-script posts already shipped this cycle.",
+      "Artemis 2026 42-hour median benchmark \u2014 source itself flags figures as 'illustrative and directional, not a controlled study,' weaker evidence quality than the Blazeo SLA stat.",
+      "Classic MIT/HBR 5-minute and 7-60x stats \u2014 already the brand's core repeated numbers, zero novelty for a dedicated research post."
+    ],
+    "category": "third_party_research"
   }
 ]
