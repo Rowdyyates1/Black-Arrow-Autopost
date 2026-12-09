@@ -8,5 +8,15 @@
       "A compounding follow-up window chart (overlaps with prior decay-curve framework)"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Contrarian POV: referrals are the highest-converting leads but the most neglected, because owners assume trust buys them time to be slow",
+    "score": 88,
+    "rejected": [
+      "Stop firing your marketing agency, fire your follow-up process (too close to the already-shipped ad-spend-envy and hire-vs-automate posts)",
+      "Your website isn't the problem, your phone is (overlaps with prior missed-call and voicemail-greeting posts)",
+      "The best salesperson you have isn't a person (too close to the already-shipped hire-vs-automate contrarian post)"
+    ],
+    "category": "contrarian_pov"
   }
 ]

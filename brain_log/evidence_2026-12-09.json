@@ -13,5 +13,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "informed_interpretation",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Referrals close better than other lead sources",
+        "status": "qualified"
+      },
+      {
+        "text": "Owners often delay following up on referrals because the lead already trusts them",
+        "status": "illustrative"
+      },
+      {
+        "text": "Logging and replying to a referral within the hour protects the close rate the referral earned",
+        "status": "rewritten"
+      }
+    ]
   }
 ]
