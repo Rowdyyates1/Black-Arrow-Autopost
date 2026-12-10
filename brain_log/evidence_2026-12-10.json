@@ -21,5 +21,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "general_pattern",
+    "disclosure": "The productivity cost of switching between apps reflects a general, widely observed workplace pattern; no single study or Black Arrow-specific data is cited.",
+    "claims": [
+      {
+        "text": "Switching between apps for one lead can cost owners real time over a week",
+        "status": "rewritten"
+      },
+      {
+        "text": "Black Arrow platform combines CRM, two-way texting, booking, review collection, and revenue reporting in one system",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, no card needed, cancel anytime",
+        "status": "verified"
+      }
+    ]
   }
 ]

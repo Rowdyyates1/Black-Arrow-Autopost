@@ -8,5 +8,16 @@
       "2026 Instagram Reels hook-trend commentary - interesting but not a business tactic, fails the 'make more money this week' standard"
     ],
     "category": "education_informative"
+  },
+  {
+    "chosen": "Tool sprawl / app-switching time loss as the pain point that opens the all-in-one platform's 14-day free trial",
+    "score": 88,
+    "rejected": [
+      "Referral deal as the hook (already shipped this cycle)",
+      "Unified inbox as the lead feature (already shipped)",
+      "Revenue reporting as the lead feature (already shipped)",
+      "Missed-call text-back as the anchor (already shipped)"
+    ],
+    "category": "platform_promo"
   }
 ]

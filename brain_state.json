@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-07-20",
-      "category": "objection_nurture",
-      "format": "carousel"
-    },
-    {
-      "date": "2026-07-20",
       "category": "demonstrations_walkthroughs",
       "format": "slideshow"
     },
@@ -1998,6 +1993,11 @@
     {
       "date": "2026-12-10",
       "category": "education_informative",
+      "format": "reel"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "platform_promo",
       "format": "reel"
     }
   ],
