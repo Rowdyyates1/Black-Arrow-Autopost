@@ -1,0 +1,25 @@
+[
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Based on documented Google Business Profile Q&A functionality and widely corroborated local-SEO guidance",
+    "claims": [
+      {
+        "text": "Every Google Business Profile has a public Q&A section anyone can post to or answer",
+        "status": "third_party"
+      },
+      {
+        "text": "Business owners can seed their own questions and answer them using a personal account to post and the business account to answer, which is Google's intended use of the feature",
+        "status": "third_party"
+      },
+      {
+        "text": "Seeding common questions (service area, estimate fees, after-hours rates, license status, turnaround time) filters out calls that were only ever qualifying questions",
+        "status": "informed_interpretation"
+      },
+      {
+        "text": "Black Arrow offers a free look at call response speed as part of its tools",
+        "status": "verified"
+      }
+    ]
+  }
+]
