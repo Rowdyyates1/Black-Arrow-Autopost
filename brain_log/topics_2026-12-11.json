@@ -19,5 +19,15 @@
       "GBP booking-button partner control (rejected outright, already shipped as a prior post)"
     ],
     "category": "news_industry"
+  },
+  {
+    "chosen": "Ad ROI Calculator reframed around the kill-or-scale budget decision, next in the established tool rotation after Black Arrow OS",
+    "score": 89,
+    "rejected": [
+      "Another Black Arrow OS angle (too recent, used just before the last two posts) - 55",
+      "GBP news angle (GBP Message button angle already shipped last cycle, duplicate risk) - 60",
+      "Carousel database reactivation deep-dive (category mismatch, demonstration already shipped multiple times) - 65"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

@@ -36,5 +36,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The Ad ROI Calculator is a free tool published on the Black Arrow tools page",
+        "status": "verified"
+      },
+      {
+        "text": "It uses ad spend, lead count, and close rate to calculate true cost per booked job",
+        "status": "qualified"
+      },
+      {
+        "text": "Cost per lead alone can mislead an owner about which campaign is actually worth keeping",
+        "status": "qualified"
+      }
+    ]
   }
 ]
