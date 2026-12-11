@@ -1,0 +1,21 @@
+[
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The platform includes automated review collection as a published feature.",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, no card needed.",
+        "status": "verified"
+      },
+      {
+        "text": "Customers are most likely to respond positively right after job completion, before the moment fades.",
+        "status": "qualified"
+      }
+    ]
+  }
+]

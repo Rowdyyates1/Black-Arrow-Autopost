@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "Automated review collection as the fix for the lost 'right after the job' review window, promoted as a Platform/Trial feature for the first time.",
+    "score": 87,
+    "rejected": [
+      "Database reactivation / win-backs as Trial anchor (already shipped as a demonstration carousel, not fresh for Trial category)",
+      "Automated missed-call callback as Trial anchor (overlaps heavily with prior missed-call text-back demonstration)",
+      "Booking page as Trial anchor (recently tied to a GBP post, reduces novelty this cycle)"
+    ],
+    "category": "platform_promo"
+  }
+]
