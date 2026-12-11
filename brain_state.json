@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-07-21",
-      "category": "platform_promo",
-      "format": "carousel"
-    },
-    {
-      "date": "2026-07-21",
       "category": "demonstrations_walkthroughs",
       "format": "carousel"
     },
@@ -1998,6 +1993,11 @@
     {
       "date": "2026-12-11",
       "category": "platform_promo",
+      "format": "reel"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "news_industry",
       "format": "reel"
     }
   ],

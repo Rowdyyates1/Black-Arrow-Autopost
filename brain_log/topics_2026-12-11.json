@@ -8,5 +8,16 @@
       "Booking page as Trial anchor (recently tied to a GBP post, reduces novelty this cycle)"
     ],
     "category": "platform_promo"
+  },
+  {
+    "chosen": "Google's new multi-channel GBP Message button (text/WhatsApp/Messenger) as an unwatched lead channel, reframed through the speed-to-lead lens",
+    "score": 88,
+    "rejected": [
+      "Instagram's 5-hashtag cap and Your Algorithm rollout (score 60, lower revenue relevance, widely reported elsewhere)",
+      "Google's 2026 neutral-review-request policy tightening (score 68, less fresh, overlaps with existing review-generation content)",
+      "Google's announced December core update notice (score 45, not live or actionable yet per Google's own spokesperson)",
+      "GBP booking-button partner control (rejected outright, already shipped as a prior post)"
+    ],
+    "category": "news_industry"
   }
 ]

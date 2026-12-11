@@ -17,5 +17,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Source: Google's Small Business Bulletin, December 2026",
+    "claims": [
+      {
+        "text": "Google Business Profile's Message button on Search and Maps now supports text, WhatsApp, and Facebook Messenger",
+        "status": "verified"
+      },
+      {
+        "text": "most shops have someone monitoring the phone but not every new message channel",
+        "status": "qualified"
+      },
+      {
+        "text": "a new lead channel only improves close rate if it's actively monitored and answered quickly",
+        "status": "qualified"
+      }
+    ]
   }
 ]
