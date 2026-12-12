@@ -8,5 +8,16 @@
       "Weekly pipeline review agenda (too close to the already-shipped Friday audit ritual)"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Revenue Calculator reframed as a 'reverse-engineer your quarterly revenue goal' tool, run twice to show the dollar value of speed-to-lead",
+    "score": 86,
+    "rejected": [
+      "Lead Response Audit: time-of-day/day-of-week response gap (held for a future cycle)",
+      "Follow-Up Builder: cross-channel (text+email) sequencing gap (held, Follow-Up Builder recently used 3x)",
+      "Black Arrow OS: any angle (overused this cycle, 3 prior angles already shipped)",
+      "GBP/news angle (no fresh verifiable update found this search; category today is Offers/Lead Magnets, not News)"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

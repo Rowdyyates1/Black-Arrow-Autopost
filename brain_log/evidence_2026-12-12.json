@@ -21,5 +21,20 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "Speed-to-lead close rate figure is a widely cited industry benchmark, not a Black Arrow internal stat; qualified accordingly in copy.",
+    "claims": [
+      {
+        "text": "The Revenue Calculator takes current close rate and average job value and shows the lead count needed to hit a revenue goal",
+        "status": "verified"
+      },
+      {
+        "text": "Industry response-time studies link five-minute lead response to close rates near double the slower alternative",
+        "status": "rewritten"
+      }
+    ]
   }
 ]
