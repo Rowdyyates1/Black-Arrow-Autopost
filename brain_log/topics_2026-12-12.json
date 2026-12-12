@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "The 5-Field CRM Record Check: a record-completeness audit framework (source, owner, last contact, next action, stage) for diagnosing why leads fall through",
+    "score": 87,
+    "rejected": [
+      "Response-tier framework by lead temperature (overlaps prior triage/segmentation posts)",
+      "Lead source ROI ledger (better suited to a calculator/offer post, not a frameworks post)",
+      "Weekly pipeline review agenda (too close to the already-shipped Friday audit ritual)"
+    ],
+    "category": "authority_frameworks"
+  }
+]

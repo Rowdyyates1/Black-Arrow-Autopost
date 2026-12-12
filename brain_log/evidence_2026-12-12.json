@@ -1,0 +1,25 @@
+[
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Most CRM breakdowns come from incomplete lead records rather than a shortage of leads",
+        "status": "qualified"
+      },
+      {
+        "text": "A usable lead record needs source, owner, last contact, next action, and stage",
+        "status": "illustrative"
+      },
+      {
+        "text": "The platform offers a 14-day free trial with no card required and cancel anytime",
+        "status": "verified"
+      },
+      {
+        "text": "The platform's CRM and automation can capture these fields automatically as leads move through the pipeline",
+        "status": "verified"
+      }
+    ]
+  }
+]
