@@ -19,5 +19,15 @@
       "GBP/news angle (no fresh verifiable update found this search; category today is Offers/Lead Magnets, not News)"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "Booking back-and-forth (calls/texts/DMs) as a hidden lead-killer, solved by the platform's booking page",
+    "score": 87,
+    "rejected": [
+      "Referral deal spotlight reel (already anchored a prior Trial post)",
+      "Win-backs/database reactivation trial pitch (already demonstrated as a carousel)",
+      "Quiz funnel qualification trial pitch (already demonstrated as a carousel)"
+    ],
+    "category": "platform_promo"
   }
 ]

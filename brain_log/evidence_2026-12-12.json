@@ -36,5 +36,24 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Most service businesses still coordinate bookings through a manual mix of calls, texts, and DMs",
+        "status": "qualified"
+      },
+      {
+        "text": "Black Arrow's platform includes a booking page tied to a live calendar with automated confirmations and reminders",
+        "status": "verified"
+      },
+      {
+        "text": "14-day full-access free trial, no card needed, cancel anytime",
+        "status": "verified"
+      }
+    ]
   }
 ]
