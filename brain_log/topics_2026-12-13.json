@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "Full labeled demonstration of an automated post-job review-request sequence (trigger, first text, reminder, stop point, reply-routing) as an unclaimed system walkthrough distinct from every reactivation, missed-call, and follow-up demo already shipped",
+    "score": 85,
+    "rejected": [
+      "Missed-call text-back scripted demo (already shipped multiple variants)",
+      "Appointment reminder three-text cadence demo (already shipped)",
+      "Database reactivation sequence demo (already shipped)"
+    ],
+    "category": "demonstrations_walkthroughs"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "format": "carousel",
+    "class": "first_party_demonstration",
+    "disclosure": "Example workflow \u2014 not a specific client account",
+    "claims": [
+      {
+        "text": "The platform can trigger an automated review request the moment a job is marked complete in the CRM",
+        "status": "verified"
+      },
+      {
+        "text": "Asking for a review soon after the job while the experience is fresh tends to get more follow-through than waiting",
+        "status": "qualified"
+      },
+      {
+        "text": "A customer reply can route to the business inbox instead of posting publicly, letting an issue get addressed first",
+        "status": "illustrative"
+      }
+    ]
+  }
+]
