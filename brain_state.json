@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-07-23",
-      "category": "objection_nurture",
-      "format": "carousel"
-    },
-    {
-      "date": "2026-07-23",
       "category": "authority_frameworks",
       "format": "carousel"
     },
@@ -1998,6 +1993,11 @@
     {
       "date": "2026-12-13",
       "category": "demonstrations_walkthroughs",
+      "format": "carousel"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "objection_nurture",
       "format": "carousel"
     }
   ],

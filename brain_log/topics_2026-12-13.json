@@ -8,5 +8,15 @@
       "Database reactivation sequence demo (already shipped)"
     ],
     "category": "demonstrations_walkthroughs"
+  },
+  {
+    "chosen": "The 'automation feels robotic' objection, reframed around the honest pattern that trust hinges on a human exit ramp, not the automation itself, closing with the platform's unified inbox/two-way texting as the mechanism.",
+    "score": 88,
+    "rejected": [
+      "Generic 'it feels impersonal' objection (already shipped multiple times this cycle)",
+      "Done-for-you cost objection reframe (redundant and risks implying pricing)",
+      "Platform adoption/complexity objection (already shipped as a prior hesitation post)"
+    ],
+    "category": "objection_nurture"
   }
 ]

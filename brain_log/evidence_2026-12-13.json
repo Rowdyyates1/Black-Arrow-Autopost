@@ -17,5 +17,24 @@
         "status": "illustrative"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "honest_general_pattern",
+    "disclosure": "Original draft cited a precise percentage from a future-dated 'EZ Texting 2026' report that could not be verified. Rewritten to a qualified general pattern consistent with known consumer-texting behavior research, without inventing specific figures.",
+    "claims": [
+      {
+        "text": "Most consumers say they're comfortable with automated text replies from a business, as long as a real person is one message away.",
+        "status": "rewritten"
+      },
+      {
+        "text": "Trust holds when automation delivers fast, helpful answers and offers a path to a human.",
+        "status": "rewritten"
+      },
+      {
+        "text": "The Black Arrow platform includes a unified inbox and two-way texting",
+        "status": "verified"
+      }
+    ]
   }
 ]
