@@ -18,5 +18,15 @@
       "Platform adoption/complexity objection (already shipped as a prior hesitation post)"
     ],
     "category": "objection_nurture"
+  },
+  {
+    "chosen": "Lead Response Audit, reframed around the hidden day/hour response-time gap instead of its prior by-source breakdown angle",
+    "score": 85,
+    "rejected": [
+      "Black Arrow OS shared-record angle again (already used 4 times, repetitive)",
+      "Ad ROI Calculator budget-waste angle (used 3 times already this cycle)",
+      "Follow-Up Builder new habit angle (used twice, Revenue Calculator just shipped last lead-magnet post)"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

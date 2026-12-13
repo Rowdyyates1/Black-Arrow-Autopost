@@ -36,5 +36,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "qualified_third_party_citation",
+    "disclosure": "The 17% response-within-an-hour figure and the 5-minute close-rate lift are widely cited industry speed-to-lead benchmarks, not Black Arrow's proprietary data. The audit's day/hour breakdown and no-signup access are Black Arrow's own tool facts.",
+    "claims": [
+      {
+        "text": "Industry speed-to-lead research shows only about 17% of service businesses respond to a new lead within an hour",
+        "status": "rewritten"
+      },
+      {
+        "text": "responding within 5 minutes roughly doubles the odds of closing it",
+        "status": "rewritten"
+      },
+      {
+        "text": "the Lead Response Audit splits response time by day and hour, free, no signup",
+        "status": "verified"
+      }
+    ]
   }
 ]
