@@ -48,5 +48,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The Follow-Up Builder is a free tool at blackarrow.ltd/tools that writes follow-up messages for a lead sequence",
+        "status": "verified"
+      },
+      {
+        "text": "Most buyers don't say yes on the first message, and most businesses stop following up too early",
+        "status": "qualified"
+      },
+      {
+        "text": "No signup required to use the tool",
+        "status": "verified"
+      }
+    ]
   }
 ]
