@@ -1,0 +1,29 @@
+[
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "Reflects commonly observed missed-call text-back response patterns across service businesses. Approximate figures, not tied to a single named study.",
+    "claims": [
+      {
+        "text": "Close to a third of missed callers reply to an automated text back, roughly 33%",
+        "status": "rewritten"
+      },
+      {
+        "text": "Reply rates stay fairly consistent over time rather than spiking occasionally",
+        "status": "rewritten"
+      },
+      {
+        "text": "After-hours missed-call texts get replies at a rate close to daytime texts",
+        "status": "rewritten"
+      },
+      {
+        "text": "Most recovered conversations finish entirely over text without a phone call",
+        "status": "rewritten"
+      },
+      {
+        "text": "Black Arrow's platform sends an automated text the moment a call is missed, day or night",
+        "status": "verified"
+      }
+    ]
+  }
+]

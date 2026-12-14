@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "Honestly-framed general pattern that automated missed-call text-back recovers roughly a third of otherwise-lost callers, including near-parity after-hours performance, as proof of the platform's instant text-back feature",
+    "score": 82,
+    "rejected": [
+      "BrightLocal 2026 review-count threshold stat (47% won't consider a business with under 20 reviews) - score 75, solid but less tied to the platform's core recovery feature",
+      "Generic speed-to-lead MIT/HBR benchmark stats - score 60, heavily reused across this account already",
+      "Vendor missed-call-text-back claims debunking (aiemply.com) - score 55, too negative in tone for the brand and risks undermining the account's own missed-call messaging"
+    ],
+    "category": "third_party_research"
+  }
+]
