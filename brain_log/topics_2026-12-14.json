@@ -8,5 +8,15 @@
       "Vendor missed-call-text-back claims debunking (aiemply.com) - score 55, too negative in tone for the brand and risks undermining the account's own missed-call messaging"
     ],
     "category": "third_party_research"
+  },
+  {
+    "chosen": "Reframe the 'is this even legal' hesitation around automated texting as a consent-documentation habit, not a reason to avoid automation",
+    "score": 89,
+    "rejected": [
+      "Past-failure objection ('we tried automation before and it didn't work')",
+      "Too-small-for-this scale objection",
+      "Repeat of the 'feels impersonal' human-exit-ramp angle (already shipped)"
+    ],
+    "category": "objection_nurture"
   }
 ]

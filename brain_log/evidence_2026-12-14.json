@@ -25,5 +25,28 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "informed_interpretation",
+    "disclosure": "Practical guidance, not legal advice; owners should confirm requirements for their situation.",
+    "claims": [
+      {
+        "text": "Consent matters for texting a lead, regardless of whether the message is typed manually or sent by automation",
+        "status": "qualified"
+      },
+      {
+        "text": "Replying to an inbound inquiry differs from unsolicited outreach",
+        "status": "qualified"
+      },
+      {
+        "text": "Adding a consent line, an opt-out line, and a logged consent date are practical steps an owner can take this week",
+        "status": "illustrative"
+      },
+      {
+        "text": "The platform offers a 14-day free trial with full access and no card required",
+        "status": "verified"
+      }
+    ]
   }
 ]
