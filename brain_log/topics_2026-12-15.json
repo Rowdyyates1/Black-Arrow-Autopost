@@ -9,5 +9,15 @@
       "The Decision Window framework (inquiry window, comparison window, readiness window) \u2014 scored 68, too structurally similar to the already-shipped three-bucket segmentation model"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Full demonstration of the first-hour new-lead instant-response sequence (CRM-logged, auto-text, escalation, booking link)",
+    "score": 88,
+    "rejected": [
+      "Review-request sequence walkthrough (already shipped)",
+      "Database reactivation sequence (already shipped)",
+      "Generic pipeline-stage automation demo (overlaps with prior stage/ladder/matrix frameworks)"
+    ],
+    "category": "demonstrations_walkthroughs"
   }
 ]
