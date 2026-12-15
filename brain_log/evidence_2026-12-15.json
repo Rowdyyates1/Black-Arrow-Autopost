@@ -1,0 +1,21 @@
+[
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "Based on the general behavioral-economics contrast/anchoring effect in choice architecture, not a measured Black Arrow client result.",
+    "claims": [
+      {
+        "text": "Offering three pricing tiers converts better than a single price because of contrast/anchoring effects in how people judge price",
+        "status": "qualified"
+      },
+      {
+        "text": "Leading with the middle tier makes it appear as the reasonable default choice",
+        "status": "qualified"
+      },
+      {
+        "text": "A tiered quote structure can raise average ticket without requiring a higher close rate",
+        "status": "informed_interpretation"
+      }
+    ]
+  }
+]
