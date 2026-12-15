@@ -19,5 +19,15 @@
       "Generic pipeline-stage automation demo (overlaps with prior stage/ladder/matrix frameworks)"
     ],
     "category": "demonstrations_walkthroughs"
+  },
+  {
+    "chosen": "Review gating turns 'ask only happy customers' into a suspension risk, reframed into a this-week script fix tied to automated review collection.",
+    "score": 89,
+    "rejected": [
+      "GBP Q&A API shutdown (Nov 2025) as a 'this tactic is dead' correction post",
+      "December 2026 Google core update general wait-and-measure SEO advice",
+      "GBP Insights-to-Performance migration as a data-pull tutorial"
+    ],
+    "category": "education_informative"
   }
 ]

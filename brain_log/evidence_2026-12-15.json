@@ -36,5 +36,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Source: Google Business Profile guidelines on review solicitation (review gating)",
+    "claims": [
+      {
+        "text": "Google's Business Profile guidelines prohibit selectively asking only satisfied customers for reviews, a practice Google calls review gating and treats as manipulation",
+        "status": "rewritten"
+      },
+      {
+        "text": "Google can pause new reviews on a profile and show customers a banner when it detects spam or manipulation patterns",
+        "status": "qualified"
+      },
+      {
+        "text": "The Black Arrow platform can send an automated review request after every job",
+        "status": "verified"
+      }
+    ]
   }
 ]
