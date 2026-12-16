@@ -50,5 +50,20 @@
         "status": "illustrative"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Platform includes quiz funnels that qualify leads and route them into the CRM",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, no card required, cancel anytime",
+        "status": "verified"
+      }
+    ]
   }
 ]
