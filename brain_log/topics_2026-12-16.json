@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "Google's emerging AI agentic-calling feature (it phones businesses on a customer's behalf to compare price/availability) reframed into a this-week phone-training fix",
+    "score": 91,
+    "rejected": [
+      "Google Business Home redesign and new reporting dashboard (real but too UI-level, low actionability)",
+      "Hidden-message/text-reveal IG Reels trend format (trendy but not grounded in service-business evidence)",
+      "GBP Message button covering text/WhatsApp/Messenger (already shipped in a prior post)"
+    ],
+    "category": "education_informative"
+  }
+]

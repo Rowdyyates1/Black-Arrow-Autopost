@@ -4,5 +4,32 @@
     "class": null,
     "disclosure": "",
     "claims": []
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Based on early third-party reporting on Google's AI calling feature. Specifics may shift as the rollout continues.",
+    "claims": [
+      {
+        "text": "Google's AI agent calls local businesses on behalf of a customer to check price and availability",
+        "status": "third_party"
+      },
+      {
+        "text": "the call opens with an automated line announcing it is calling on behalf of a customer",
+        "status": "third_party"
+      },
+      {
+        "text": "the agent favors businesses already ranking well in local search",
+        "status": "third_party"
+      },
+      {
+        "text": "the agent reports pricing and availability back to the customer, compared against other businesses it contacted",
+        "status": "third_party"
+      },
+      {
+        "text": "home repair, auto, beauty, and pet care are early categories for this feature",
+        "status": "third_party"
+      }
+    ]
   }
 ]
