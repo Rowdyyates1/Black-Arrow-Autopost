@@ -8,5 +8,15 @@
       "GBP Message button covering text/WhatsApp/Messenger (already shipped in a prior post)"
     ],
     "category": "education_informative"
+  },
+  {
+    "chosen": "The six-stage customer-journey framework (attention, clarity, qualify, follow-up, nurture, profit) as a self-audit tool, pulled directly from Black Arrow's own site model",
+    "score": 88,
+    "rejected": [
+      "Three Doors lead-channel mix framework (lower actionability, less distinct)",
+      "Follow-up economics model (overlaps too closely with prior Revenue Calculator posts)",
+      "Service P&L leak map (too close to the already-shipped four-systems leak diagnostic)"
+    ],
+    "category": "authority_frameworks"
   }
 ]

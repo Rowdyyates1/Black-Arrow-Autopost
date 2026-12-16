@@ -31,5 +31,24 @@
         "status": "third_party"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "verified_company_capability",
+    "disclosure": "Framework reflects Black Arrow's own published customer-journey model. The response-time statistic is widely cited lead-response research, not a Black Arrow-measured result.",
+    "claims": [
+      {
+        "text": "The six-stage journey (attention, clarity, qualify, follow-up, nurture, profit) mirrors Black Arrow's own site model",
+        "status": "verified"
+      },
+      {
+        "text": "Lead-response research shows only about 17% of leads get a reply within an hour, and a five-minute reply roughly doubles close rate",
+        "status": "cited"
+      },
+      {
+        "text": "A weak link at any stage costs an already-paid-for customer",
+        "status": "illustrative"
+      }
+    ]
   }
 ]
