@@ -9,5 +9,15 @@
       "Price anchoring language in the first text reply (overlaps conceptually with existing written-response-standard post)"
     ],
     "category": "education_informative"
+  },
+  {
+    "chosen": "Contrarian POV: reviews don't win the job, reply speed does",
+    "score": 86,
+    "rejected": [
+      "Missed call is an opportunity, not a loss (overlaps prior missed-call text-back demos)",
+      "Automation won't make you impersonal, silence does (overlaps shipped 'feels impersonal' objection post)",
+      "More ad spend isn't the real growth lever (overlaps shipped ad-spend-envy angle)"
+    ],
+    "category": "contrarian_pov"
   }
 ]

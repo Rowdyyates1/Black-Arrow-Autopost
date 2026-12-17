@@ -32,5 +32,24 @@
         "status": "illustrative"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "general_pattern",
+    "disclosure": "Response-time statistics reflect widely cited industry research on lead contact and conversion speed, not Black Arrow's own client data.",
+    "claims": [
+      {
+        "text": "Most service businesses take longer than an hour to answer a new lead",
+        "status": "qualified"
+      },
+      {
+        "text": "Answering within five minutes can roughly double the close rate",
+        "status": "qualified"
+      },
+      {
+        "text": "Between two similarly-reviewed contractors, the faster responder tends to win the job",
+        "status": "qualified"
+      }
+    ]
   }
 ]
