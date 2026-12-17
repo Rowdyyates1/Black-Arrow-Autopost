@@ -1,0 +1,21 @@
+[
+  {
+    "format": "slideshow",
+    "class": null,
+    "disclosure": "",
+    "claims": [
+      {
+        "claim": "Most dead leads never said no, they just went quiet once follow-up stopped",
+        "class": "general_pattern",
+        "status": "rewritten",
+        "note": "Qualified with 'often' to avoid presenting an unverified absolute as fact"
+      },
+      {
+        "claim": "4-message win-back sequence example",
+        "class": "demonstration",
+        "status": "original",
+        "note": "Explicitly labeled illustrative workflow, not a client result or testimonial"
+      }
+    ]
+  }
+]
