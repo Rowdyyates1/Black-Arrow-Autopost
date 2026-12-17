@@ -17,5 +17,20 @@
         "note": "Explicitly labeled illustrative workflow, not a client result or testimonial"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "general_pattern",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Owners quote a price and go silent, letting the lead read it as an invitation to 'think about it'",
+        "status": "illustrative"
+      },
+      {
+        "text": "An alternative-choice question (mornings or afternoons) gets a commitment faster than an open yes/no ask",
+        "status": "illustrative"
+      }
+    ]
   }
 ]
