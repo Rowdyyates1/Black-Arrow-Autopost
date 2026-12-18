@@ -28,5 +28,24 @@
         "status": "illustrative"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "qualified_third_party_citation",
+    "disclosure": "Response-time and conversion figures reflect widely cited industry research on lead response speed, not Black Arrow's proprietary client data.",
+    "claims": [
+      {
+        "text": "Only 17% of service businesses contact a new lead within five minutes",
+        "status": "cited"
+      },
+      {
+        "text": "Leads contacted within five minutes close at about double the rate of leads contacted later",
+        "status": "cited"
+      },
+      {
+        "text": "Multiplying the close-rate gap by average ticket estimates the dollar cost of slow response",
+        "status": "illustrative"
+      }
+    ]
   }
 ]

@@ -18,5 +18,15 @@
       "Ad ROI Calculator used to compare cost-per-customer across two ad channels"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "The Silence Tax: a four-step manual framework for owners to calculate the real dollar cost of slow lead response using their own numbers",
+    "score": 91,
+    "rejected": [
+      "The 90/10 Trap: a budget-allocation framework comparing ad spend to follow-up systems investment",
+      "A competitor-CRM news reaction angle (Forever CRM / ServiceNow PR coverage) reframed for service owners",
+      "A hire-vs-automate decision framework for answering services versus automated text-back"
+    ],
+    "category": "authority_frameworks"
   }
 ]
