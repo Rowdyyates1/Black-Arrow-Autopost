@@ -1,0 +1,17 @@
+[
+  {
+    "format": "carousel",
+    "class": "informed_interpretation",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Matching review-ask timing to how quickly a customer feels the job's benefit improves response, based on general satisfaction and memory-decay patterns",
+        "status": "qualified"
+      },
+      {
+        "text": "The platform can time automated review requests to the job rather than a fixed calendar date",
+        "status": "verified"
+      }
+    ]
+  }
+]

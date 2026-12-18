@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "The Review Window framework: three timing windows (Glow, Settle, Proof) matched to job type for when to ask for a review",
+    "score": 84,
+    "rejected": [
+      "Channel Response Map (expected reply speed by lead channel) - too close to already-saturated speed-to-lead cluster",
+      "Three-question lead qualification framework - too generic, low novelty",
+      "Monday CRM reset checklist - overlaps with prior weekday-mapped operating calendar"
+    ],
+    "category": "authority_frameworks"
+  }
+]
