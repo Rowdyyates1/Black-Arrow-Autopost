@@ -8,5 +8,15 @@
       "Monday CRM reset checklist - overlaps with prior weekday-mapped operating calendar"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Revenue Calculator reframed as a break-even leads decision tool for budgeting ad spend",
+    "score": 88,
+    "rejected": [
+      "Lead Response Audit flagging the single slowest lead of the month",
+      "Black Arrow OS one-tap hot/warm/cold tagging angle",
+      "Ad ROI Calculator used to compare cost-per-customer across two ad channels"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

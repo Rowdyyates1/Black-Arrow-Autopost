@@ -13,5 +13,20 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The Revenue Calculator is a free tool at blackarrow.ltd/tools with no signup or card required",
+        "status": "verified"
+      },
+      {
+        "text": "$3,000 ad spend / $450 average ticket / 25% close rate example yielding 27 break-even leads",
+        "status": "illustrative"
+      }
+    ]
   }
 ]
