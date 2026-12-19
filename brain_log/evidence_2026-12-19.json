@@ -1,0 +1,17 @@
+[
+  {
+    "format": "reel",
+    "class": "qualified_third_party_citation",
+    "disclosure": "References the widely cited 2011 lead response management research (Oldroyd, Elkington, Teyssier) on contact-speed-to-qualification rates. Original draft's invented 17%-response and flat 'double the leads' figures were replaced with the defensible, citable 7x qualification stat from that study. The 'first responder wins' line is framed as a general competitive pattern, not a specific statistic.",
+    "claims": [
+      {
+        "text": "replying within an hour makes a business nearly 7x more likely to qualify a lead, per a widely cited lead response study",
+        "status": "rewritten"
+      },
+      {
+        "text": "in competitive local markets, the business that calls back first usually wins the job",
+        "status": "rewritten"
+      }
+    ]
+  }
+]
