@@ -18,5 +18,16 @@
       "Another speed-to-lead SLA benchmark stat (category already heavily saturated this cycle)"
     ],
     "category": "third_party_research"
+  },
+  {
+    "chosen": "Google replaced GBP Q&A with an AI answer engine (Ask Maps) that pulls from profile data; teach owners to audit and complete their listing this week so the AI answers correctly.",
+    "score": 85,
+    "rejected": [
+      "GBP post scheduling and multi-location publishing update (lower relevance/novelty for single-location owners, score ~60)",
+      "Facebook Messenger added as a GBP chat option (too close to prior GBP message-button post, score ~55)",
+      "December 2026 core update general protocol reminder (evergreen but less fresh this cycle, score ~60)",
+      "Holiday 'gift list' seasonal reel framing for service businesses (too content-mill, not sharp enough for brand standard, score ~40)"
+    ],
+    "category": "education_informative"
   }
 ]

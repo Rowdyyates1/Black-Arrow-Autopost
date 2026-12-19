@@ -36,5 +36,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Rollout and exact AI behavior vary by market; recommendations reflect reported best practice for the new feature.",
+    "claims": [
+      {
+        "text": "Google shut down the Q&A API and phased out the public Q&A section, replacing it with an AI feature that generates answers on the spot",
+        "status": "third_party"
+      },
+      {
+        "text": "Local SEO specialists report the AI feature leans on profile details, reviews, photos and the business website to generate those answers",
+        "status": "third_party"
+      },
+      {
+        "text": "Completing service descriptions, adding FAQ-relevant photos, and replying to reviews with specifics gives the AI better source material to answer from",
+        "status": "general_pattern"
+      }
+    ]
   }
 ]

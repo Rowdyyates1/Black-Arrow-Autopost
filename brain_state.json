@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-07-30",
-      "category": "offers_lead_magnets",
-      "format": "image"
-    },
-    {
-      "date": "2026-07-30",
       "category": "objection_nurture",
       "format": "carousel"
     },
@@ -1999,6 +1994,11 @@
       "date": "2026-12-19",
       "category": "third_party_research",
       "format": "carousel"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "education_informative",
+      "format": "reel"
     }
   ],
   "site_hash": "b33083f8d192c6f0",
