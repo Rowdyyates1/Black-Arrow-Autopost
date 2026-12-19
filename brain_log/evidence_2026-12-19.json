@@ -13,5 +13,28 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "third_party_research",
+    "disclosure": "Attributed to a Harvard Business School study, BrightLocal 2026, and Northwestern Spiegel Research Center",
+    "claims": [
+      {
+        "text": "A one-star increase in Yelp rating is linked to a 5-9% revenue increase for independent businesses, with no measurable effect for chains",
+        "status": "third_party"
+      },
+      {
+        "text": "74% of consumers only consider reviews from the past three months relevant to their decision (BrightLocal 2026)",
+        "status": "third_party"
+      },
+      {
+        "text": "Conversion rises roughly 270% once a business has 5 or more reviews versus none (Northwestern Spiegel Research Center)",
+        "status": "third_party"
+      },
+      {
+        "text": "Automated review requests sent the moment a job closes",
+        "status": "verified"
+      }
+    ]
   }
 ]

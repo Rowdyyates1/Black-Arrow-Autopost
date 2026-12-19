@@ -8,5 +8,15 @@
       "CRM without automation is just an expensive spreadsheet (lower actionability, feels like a feature pitch not a stance)"
     ],
     "category": "contrarian_pov"
+  },
+  {
+    "chosen": "HBS revenue-per-star research + BrightLocal recency + Spiegel first-five-reviews finding, closing on the automated review-request habit",
+    "score": 90,
+    "rejected": [
+      "HBR 5-25x cost-to-retain-vs-acquire customer economics tied to database reactivation (less novel, overlaps prior win-back angles)",
+      "Instagram carousel-vs-reel 2026 format-shift meta commentary (low direct relevance to service-business revenue)",
+      "Another speed-to-lead SLA benchmark stat (category already heavily saturated this cycle)"
+    ],
+    "category": "third_party_research"
   }
 ]
