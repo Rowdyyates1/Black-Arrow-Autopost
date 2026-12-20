@@ -25,5 +25,20 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Black Arrow OS is a free pocket CRM tool with no signup and no card required",
+        "status": "verified"
+      },
+      {
+        "text": "The tool lets an owner see and manage every lead from their phone between jobs",
+        "status": "qualified"
+      }
+    ]
   }
 ]
