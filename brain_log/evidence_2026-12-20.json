@@ -1,0 +1,29 @@
+[
+  {
+    "format": "reel",
+    "class": null,
+    "disclosure": "",
+    "claims": [
+      {
+        "claim": "Win-back automation messages your old customer list on a schedule you set.",
+        "class": "product_feature_demonstration",
+        "status": "original"
+      },
+      {
+        "claim": "Example message: 'It's been 12 months. Time for a check-up?'",
+        "class": "labeled_example_workflow",
+        "status": "original"
+      },
+      {
+        "claim": "14 days free, full access, no card needed, cancel anytime.",
+        "class": "offer_description",
+        "status": "original"
+      },
+      {
+        "claim": "A dormant customer list represents idle revenue, not dead weight.",
+        "class": "general_pattern",
+        "status": "rewritten"
+      }
+    ]
+  }
+]
