@@ -40,5 +40,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "Removed an unverifiable precise response-rate percentage and replaced it with a qualified general industry pattern (slow, scattered response across channels costs leads).",
+    "claims": [
+      {
+        "text": "The platform combines text, DM, email, and booking requests into a single inbox",
+        "status": "verified"
+      },
+      {
+        "text": "14-day full access trial, no card needed, cancel anytime",
+        "status": "verified"
+      },
+      {
+        "text": "Most shops take hours, not minutes, to respond when leads come in across scattered channels",
+        "status": "rewritten"
+      }
+    ]
   }
 ]

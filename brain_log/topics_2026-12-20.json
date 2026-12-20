@@ -9,5 +9,15 @@
       "Follow-Up Builder new framing (used too recently, index 42 in rotation)"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "Unified inbox as the fix for channel-fragmented leads (Instagram, text, email, missed calls) on the Black Arrow platform",
+    "score": 87,
+    "rejected": [
+      "Referral deal (refer a business, get a free month) as the sole hero offer - thinner teaching value, more incentive-only framing",
+      "Two-way texting speed demo - too close to the already-shipped missed-call text-back and first-hour sequence demonstrations",
+      "Generic tool-sprawl stat reel - redundant with the prior reel that already used tool sprawl to pitch all-in-one consolidation"
+    ],
+    "category": "platform_promo"
   }
 ]
