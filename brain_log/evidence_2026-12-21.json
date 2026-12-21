@@ -1,0 +1,17 @@
+[
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Feature claim sourced from GoHighLevel changelog, Dec 7-11 2026 update roundup. Lead response-time claim reflects a well-documented general industry pattern on speed-to-lead rather than one specific study.",
+    "claims": [
+      {
+        "text": "GoHighLevel's Voice AI Flow Builder can now search availability, collect caller details, and complete a booking natively during a call",
+        "status": "verified"
+      },
+      {
+        "text": "Most service businesses take hours to respond to a new lead, and faster response times consistently correlate with higher job-win rates",
+        "status": "rewritten"
+      }
+    ]
+  }
+]
