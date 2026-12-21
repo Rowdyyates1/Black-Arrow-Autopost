@@ -32,5 +32,28 @@
         "status": "informed_interpretation"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "informed_interpretation",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "A completed job's true value includes the job itself plus repeat, referral, and review value, not just the invoice total",
+        "status": "illustrative"
+      },
+      {
+        "text": "The repeat, referral, and review components of value typically require active follow-up, review requests, and ongoing contact to materialize",
+        "status": "illustrative"
+      },
+      {
+        "text": "Black Arrow's platform includes automated follow-up, review collection, and win-back/reactivation features",
+        "status": "verified"
+      },
+      {
+        "text": "The platform offers a 14-day free trial with no card required",
+        "status": "verified"
+      }
+    ]
   }
 ]

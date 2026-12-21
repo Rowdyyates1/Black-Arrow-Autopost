@@ -19,5 +19,15 @@
       "GoHighLevel holiday discount news (score 40, wrong category for today's Offers/Lead Magnets slot and not a Black Arrow-owned offer)"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "The Four-Number Customer Value Framework: job value is the floor, repeat/referral/review value require a system",
+    "score": 87,
+    "rejected": [
+      "Callback priority order framework for multiple missed calls (recency vs. job value vs. source)",
+      "Marketing budget split framework across acquisition, follow-up, and retention spend",
+      "Four-owner responsibility map for each stage of the customer journey (too close to prior ownership-and-escalation map)"
+    ],
+    "category": "authority_frameworks"
   }
 ]

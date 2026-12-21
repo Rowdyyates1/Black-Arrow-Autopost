@@ -1,11 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-08-01",
-      "category": "platform_promo",
-      "format": "reel"
-    },
-    {
       "date": "2026-08-02",
       "category": "contrarian_pov",
       "format": "reel"
@@ -1998,6 +1993,11 @@
     {
       "date": "2026-12-21",
       "category": "offers_lead_magnets",
+      "format": "carousel"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "authority_frameworks",
       "format": "carousel"
     }
   ],
