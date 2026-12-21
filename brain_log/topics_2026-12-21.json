@@ -8,5 +8,16 @@
       "New standalone Google Business Profile Reviews API launch on Dec 18 (developer-facing, not owner-actionable)"
     ],
     "category": "news_industry"
+  },
+  {
+    "chosen": "Lead Response Audit: the channel-match blind spot (replying on the wrong medium kills an otherwise fast response)",
+    "score": 87,
+    "rejected": [
+      "Ad ROI Calculator: reallocating budget across two ad channels before Q1 (score 79, overlaps conceptually with prior kill-or-scale framing)",
+      "Revenue Calculator: price-increase lever (score 58, too close to prior average-ticket angle already shipped)",
+      "Black Arrow OS: new angle (score 50, featured most recently, would break the no-repeat-tool-in-a-row rule)",
+      "GoHighLevel holiday discount news (score 40, wrong category for today's Offers/Lead Magnets slot and not a Black Arrow-owned offer)"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

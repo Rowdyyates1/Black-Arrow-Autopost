@@ -13,5 +13,24 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "verified_company_capability",
+    "disclosure": "Response-time close rate figure reflects widely cited lead response research, not a Black Arrow proprietary measurement.",
+    "claims": [
+      {
+        "text": "The Lead Response Audit is a free, no-signup tool that measures a business's average lead response time.",
+        "status": "verified"
+      },
+      {
+        "text": "Lead response research shows replying within five minutes about doubles the close rate versus a slower reply.",
+        "status": "rewritten"
+      },
+      {
+        "text": "Leads often ignore a reply that arrives on a different channel than the one they used to reach out.",
+        "status": "informed_interpretation"
+      }
+    ]
   }
 ]
