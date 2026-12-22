@@ -28,5 +28,28 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "first_party_demonstration",
+    "disclosure": "Example workflow, illustrative only, not a live client account",
+    "claims": [
+      {
+        "text": "Automated text/email delivers the quote immediately after pricing the job",
+        "status": "illustrative"
+      },
+      {
+        "text": "Day 2/5/10 follow-up cadence as a demonstrated sequence",
+        "status": "illustrative"
+      },
+      {
+        "text": "Most shops send one follow-up and stop; deals that convert often come back on a later touch",
+        "status": "qualified"
+      },
+      {
+        "text": "The sequence can run inside the Black Arrow platform's CRM with a 14-day free trial, no card",
+        "status": "verified"
+      }
+    ]
   }
 ]

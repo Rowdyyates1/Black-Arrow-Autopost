@@ -19,5 +19,16 @@
       "Referral deal single-offer image (lower novelty than the unclaimed revenue-reporting pain point)"
     ],
     "category": "platform_promo"
+  },
+  {
+    "chosen": "Quoted-but-not-booked automated follow-up sequence (CRM demonstration)",
+    "score": 89,
+    "rejected": [
+      "Refresh the review-request sequence walkthrough (already shipped)",
+      "Database reactivation / win-back sequence (already shipped as a distinct demo)",
+      "Quiz funnel qualification walkthrough (better suited to a Trial-promo post, not Demonstrations)",
+      "Appointment reminder cadence (already shipped this cycle)"
+    ],
+    "category": "demonstrations_walkthroughs"
   }
 ]
