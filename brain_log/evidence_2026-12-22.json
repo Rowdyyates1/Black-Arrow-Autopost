@@ -1,0 +1,17 @@
+[
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The Ad ROI Calculator is a free tool published at blackarrow.ltd/tools, no signup or card required",
+        "status": "verified"
+      },
+      {
+        "text": "It takes ad spend, lead count, and close rate and returns real cost per booked job",
+        "status": "qualified"
+      }
+    ]
+  }
+]
