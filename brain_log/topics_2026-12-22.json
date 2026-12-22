@@ -9,5 +9,15 @@
       "Black Arrow OS another angle (just featured last Offers/Lead Magnets cycle, breaks no-repeat rotation rule)"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "Revenue reporting feature as the fix for owners who can't trace ad spend to booked revenue",
+    "score": 86,
+    "rejected": [
+      "Tool sprawl stat reel (already shipped as a Platform/Trial angle)",
+      "Automated missed-call callback feature spotlight (redundant with prior missed-call text-back demonstration)",
+      "Referral deal single-offer image (lower novelty than the unclaimed revenue-reporting pain point)"
+    ],
+    "category": "platform_promo"
   }
 ]

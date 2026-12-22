@@ -13,5 +13,20 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The platform provides revenue reporting that ties lead sources to outcomes",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, full access, no card needed, cancel anytime",
+        "status": "verified"
+      }
+    ]
   }
 ]
