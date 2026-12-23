@@ -9,5 +9,15 @@
       "I tried software before and it didn't stick (too close to prior 'shelfware' objection already shipped)"
     ],
     "category": "objection_nurture"
+  },
+  {
+    "chosen": "Revenue Calculator \u2014 repeat-visit frequency as the overlooked fourth revenue lever",
+    "score": 87,
+    "rejected": [
+      "Ad ROI Calculator diminishing-returns/plateau-of-spend angle",
+      "Lead Response Audit weekend/off-hours response gap",
+      "Black Arrow OS stale-quote tracking angle"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

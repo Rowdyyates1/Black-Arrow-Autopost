@@ -17,5 +17,20 @@
         "status": "illustrative"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Revenue Calculator models leads, close rate, ticket price, and repeat-visit frequency together",
+        "status": "verified"
+      },
+      {
+        "text": "a customer who returns more often compounds value without added ad spend",
+        "status": "rewritten"
+      }
+    ]
   }
 ]
