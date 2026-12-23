@@ -1,0 +1,13 @@
+[
+  {
+    "chosen": "Objection handling: 'my customers are older, they don't text back' debunked with AARP data and a concrete channel-neutral copy fix",
+    "score": 88,
+    "rejected": [
+      "Automation will replace my staff (importance 70, novelty 75, relevance 70, actionability 60, evidence 50, risk 20 - weaker evidence base)",
+      "I don't trust AI texting without oversight (too close to prior 'control' objection already shipped)",
+      "What if the automated system gives wrong information (too close to prior 'accuracy' objection already shipped)",
+      "I tried software before and it didn't stick (too close to prior 'shelfware' objection already shipped)"
+    ],
+    "category": "objection_nurture"
+  }
+]

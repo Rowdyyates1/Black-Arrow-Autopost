@@ -1,0 +1,21 @@
+[
+  {
+    "format": "carousel",
+    "class": "third_party_research",
+    "disclosure": "AARP texting-by-age research cited in general terms; message sequence is an illustrative example, not a client account",
+    "claims": [
+      {
+        "text": "Most Americans over 50 text daily, more than they email, according to AARP research",
+        "status": "rewritten"
+      },
+      {
+        "text": "Older customers already text their pharmacy, bank, and family as a general pattern",
+        "status": "general_pattern"
+      },
+      {
+        "text": "Example missed-call follow-up message wording",
+        "status": "illustrative"
+      }
+    ]
+  }
+]
