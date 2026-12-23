@@ -32,5 +32,24 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "Example workflow",
+    "claims": [
+      {
+        "text": "Most service businesses miss a meaningful share of first-time calls during busy periods, even with staff assigned to the phones",
+        "status": "rewritten"
+      },
+      {
+        "text": "One person cannot cover every hour a phone line needs coverage (lunch, job sites, after-hours, weekends)",
+        "status": "qualified"
+      },
+      {
+        "text": "A missed call triggers an automatic text asking what the caller needs and offering a callback window",
+        "status": "illustrative"
+      }
+    ]
   }
 ]

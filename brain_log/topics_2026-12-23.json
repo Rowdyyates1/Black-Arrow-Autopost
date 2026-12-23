@@ -19,5 +19,15 @@
       "Black Arrow OS stale-quote tracking angle"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "Reframe the 'I already have someone answering the phone' objection as a coverage-gap, not a performance problem, and tie it to missed-call text-back as a safety net rather than a replacement",
+    "score": 89,
+    "rejected": [
+      "'I don't have time to set this up' objection (overlaps with prior no-card risk-reversal angle)",
+      "'Automation will say the wrong thing and embarrass my brand' (overlaps with prior impersonal/human-exit-ramp angle)",
+      "'My business is too small for this' scale objection (weaker actionability, no concrete this-week test)"
+    ],
+    "category": "objection_nurture"
   }
 ]
