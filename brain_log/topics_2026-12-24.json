@@ -1,0 +1,13 @@
+[
+  {
+    "chosen": "First full step-by-step demonstration of the platform's quiz-funnel lead qualification (urgency + job-type branching) as a Demonstrations/System Walkthrough carousel",
+    "score": 86,
+    "rejected": [
+      "No-show appointment rebooking automated sequence (overlaps prior no-show/day-of-service posts)",
+      "Post-booking welcome/onboarding message sequence (overlaps prior day-of-service framing)",
+      "Lead-temperature auto-tagging framework (overlaps prior segmentation/scorecard models)",
+      "Quote-to-invoice-to-review closed loop sequence (overlaps prior quoted-but-not-booked and review-sequence demos)"
+    ],
+    "category": "demonstrations_walkthroughs"
+  }
+]

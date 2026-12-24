@@ -1,0 +1,21 @@
+[
+  {
+    "format": "carousel",
+    "class": "first_party_demonstration",
+    "disclosure": "Example workflow. Illustrative, not a specific client's live funnel.",
+    "claims": [
+      {
+        "text": "The platform supports quiz funnels that route leads by urgency and job type",
+        "status": "verified"
+      },
+      {
+        "text": "A two-question urgent/job-type branching sequence is shown as an illustrative example",
+        "status": "illustrative"
+      },
+      {
+        "text": "Most service businesses take hours to reply to a new lead",
+        "status": "rewritten"
+      }
+    ]
+  }
+]
