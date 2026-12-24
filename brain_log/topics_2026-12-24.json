@@ -9,5 +9,16 @@
       "Quote-to-invoice-to-review closed loop sequence (overlaps prior quoted-but-not-booked and review-sequence demos)"
     ],
     "category": "demonstrations_walkthroughs"
+  },
+  {
+    "chosen": "Blazeo 2026 automated-vs-manual speed-to-lead SLA gap (62.5% vs 39.1%) as evidence for automating first response",
+    "score": 87,
+    "rejected": [
+      "Velocify 391% one-minute conversion lift (overused figure across the niche, high repetition risk)",
+      "HBS revenue-per-star finding (already shipped in a prior review post)",
+      "Instagram DM-shares-as-ranking-signal trend (platform mechanic, weak tie to owner revenue action)",
+      "General 'lead quality drops 80% after 5 minutes' stat (already covered via MIT/HBR framing in prior posts)"
+    ],
+    "category": "third_party_research"
   }
 ]

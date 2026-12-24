@@ -17,5 +17,24 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "third_party_research",
+    "disclosure": "Source: Blazeo 2026 Speed-to-Lead Benchmark Report",
+    "claims": [
+      {
+        "text": "62.5% of automated-response teams meet the under-15-minute standard versus 39.1% of manual teams",
+        "status": "third_party"
+      },
+      {
+        "text": "Manual response depends on an employee having a free hand to answer",
+        "status": "informed_interpretation"
+      },
+      {
+        "text": "Faster lead response converts at a higher rate than delayed response",
+        "status": "rewritten"
+      }
+    ]
   }
 ]
