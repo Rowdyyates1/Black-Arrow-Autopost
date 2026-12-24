@@ -1,11 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-08-04",
-      "category": "authority_frameworks",
-      "format": "carousel"
-    },
-    {
       "date": "2026-08-05",
       "category": "demonstrations_walkthroughs",
       "format": "slideshow"
@@ -1999,6 +1994,11 @@
       "date": "2026-12-24",
       "category": "third_party_research",
       "format": "carousel"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "offers_lead_magnets",
+      "format": "image"
     }
   ],
   "site_hash": "610fa7aed6f45592",

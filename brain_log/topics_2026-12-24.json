@@ -20,5 +20,16 @@
       "General 'lead quality drops 80% after 5 minutes' stat (already covered via MIT/HBR framing in prior posts)"
     ],
     "category": "third_party_research"
+  },
+  {
+    "chosen": "Feature Black Arrow OS with a lead-source-tagging angle to show owners which marketing channel actually books jobs, not just generates inquiries",
+    "score": 83,
+    "rejected": [
+      "Revenue Calculator holiday booking-sweet-spot angle (too close to prior dollar-gap/break-even framings)",
+      "Ad ROI Calculator year-end budget reset (already shipped this exact framing)",
+      "Lead Response Audit weekend-response blind spot (overlaps prior by-source/time-of-day/channel-match framings)",
+      "Follow-Up Builder holiday-lull automation angle (overlaps prior one-and-done/maybe-pile framings)"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]
