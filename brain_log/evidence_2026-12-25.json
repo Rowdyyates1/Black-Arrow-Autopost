@@ -1,0 +1,25 @@
+[
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "A sequence that fires on schedule but reads like a generic check-in gets ignored regardless of speed",
+        "status": "qualified"
+      },
+      {
+        "text": "Specific, anchored messages earn replies more than generic check-ins",
+        "status": "qualified"
+      },
+      {
+        "text": "Jobs that book on later follow-up touches often resemble jobs lost on earlier ones, differing mainly in message content",
+        "status": "qualified"
+      },
+      {
+        "text": "The platform includes an automated follow-up builder that sends sequenced messages",
+        "status": "verified"
+      }
+    ]
+  }
+]
