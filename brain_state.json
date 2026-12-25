@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-08-05",
-      "category": "news_industry",
-      "format": "reel"
-    },
-    {
-      "date": "2026-08-05",
       "category": "third_party_research",
       "format": "carousel"
     },
@@ -1999,6 +1994,11 @@
       "date": "2026-12-25",
       "category": "authority_frameworks",
       "format": "carousel"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "education_informative",
+      "format": "reel"
     }
   ],
   "site_hash": "610fa7aed6f45592",

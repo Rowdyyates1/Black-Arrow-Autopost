@@ -8,5 +8,15 @@
       "Lead temperature (hot/warm/cold) framework (overlaps with prior three-bucket segmentation)"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Google's new 'Collected Info' feature auto-edits Business Profile fields from calls/chats; teach owners to check for and correct blue-flagged fields this week",
+    "score": 85,
+    "rejected": [
+      "Google Business Profile Reviews API v1alpha launch (too developer-facing, no direct owner action)",
+      "New Search Console Generative AI clicks report (useful but technical, weaker direct money-this-week action)",
+      "December core update recap (already covered via prior core-update protocol post)"
+    ],
+    "category": "education_informative"
   }
 ]

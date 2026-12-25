@@ -21,5 +21,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Based on Google's Business Profile Help documentation describing the Collected Info feature.",
+    "claims": [
+      {
+        "text": "Google now updates certain Business Profile fields based on calls or chats customers have with the business, and these edited fields appear in blue",
+        "status": "qualified"
+      },
+      {
+        "text": "Owners can delete the collected call/chat data from their profile",
+        "status": "qualified"
+      },
+      {
+        "text": "Black Arrow's free Lead Response Audit checks how a business currently handles incoming leads",
+        "status": "verified"
+      }
+    ]
   }
 ]
