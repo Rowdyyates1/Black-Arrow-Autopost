@@ -40,5 +40,28 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "Lead response benchmarks are framed as general industry data rather than brand-specific or unverified figures.",
+    "claims": [
+      {
+        "text": "The Follow-Up Builder is a free AI tool published at blackarrow.ltd/tools that drafts a follow-up message for a given lead",
+        "status": "verified"
+      },
+      {
+        "text": "Industry data shows most service businesses answer fewer than one in five leads within the first hour",
+        "status": "rewritten"
+      },
+      {
+        "text": "Teams that reply within five minutes often see close rates climb, nearly doubling in some studies",
+        "status": "rewritten"
+      },
+      {
+        "text": "The tools page requires no signup and no card",
+        "status": "verified"
+      }
+    ]
   }
 ]
