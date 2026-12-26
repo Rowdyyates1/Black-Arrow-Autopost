@@ -40,5 +40,24 @@
         "status": "informed_interpretation"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "informed_interpretation",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Calculating max jobs from job length and working hours, then dividing by close rate to find a lead ceiling",
+        "status": "illustrative"
+      },
+      {
+        "text": "Once near capacity, faster response and automated follow-up convert existing leads better than added ad spend",
+        "status": "qualified"
+      },
+      {
+        "text": "Advertising creates opportunities. Systems create revenue.",
+        "status": "qualified"
+      }
+    ]
   }
 ]

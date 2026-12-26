@@ -20,5 +20,15 @@
       "GBP Q4 2026 recap (Message button, Collected Info, Q&A-to-AI shift) (each already used individually in prior posts, would read as a repeat)"
     ],
     "category": "news_industry"
+  },
+  {
+    "chosen": "The Capacity Ceiling framework: calculating max profitable lead volume from job length, working hours, and close rate, then redirecting focus to systems once near the ceiling",
+    "score": 89,
+    "rejected": [
+      "Trust Ladder customer journey stages (overlaps shipped six-stage customer-journey model)",
+      "CAC Payback Window financial framework (overlaps shipped four-number customer value and break-even lead count angles)",
+      "Follow-Up Cadence Map (overlaps shipped four-part follow-up content framework)"
+    ],
+    "category": "authority_frameworks"
   }
 ]
