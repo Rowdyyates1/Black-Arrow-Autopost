@@ -1,0 +1,25 @@
+[
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Example script \u2014 adapt wording to your business",
+    "claims": [
+      {
+        "text": "A Cochrane review of randomized trials found text reminders raised attendance from roughly 678 to 773 per 1,000 patients compared with no reminder.",
+        "status": "third_party"
+      },
+      {
+        "text": "Two-text reminder script (24-hour and 2-hour touchpoints) with confirm/reschedule reply options.",
+        "status": "illustrative"
+      },
+      {
+        "text": "A system combining booking data with two-way texting can fire this sequence automatically.",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, no credit card required.",
+        "status": "verified"
+      }
+    ]
+  }
+]

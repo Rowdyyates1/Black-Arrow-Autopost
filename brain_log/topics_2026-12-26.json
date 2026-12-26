@@ -1,0 +1,13 @@
+[
+  {
+    "chosen": "Two-text appointment reminder sequence (word-for-word script) grounded in a Cochrane meta-analysis on no-show reduction, tied to automating it via the platform trial.",
+    "score": 89,
+    "rejected": [
+      "GBP 'Collected Info' auto-edit deep dive (already shipped)",
+      "GBP Message button regional rollout follow-up (overlaps prior post)",
+      "Core update / SEO freshness protocol (already shipped)",
+      "Voicemail-script after-hours lead capture tactic (weaker evidence base)"
+    ],
+    "category": "education_informative"
+  }
+]
