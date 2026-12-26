@@ -9,5 +9,16 @@
       "Voicemail-script after-hours lead capture tactic (weaker evidence base)"
     ],
     "category": "education_informative"
+  },
+  {
+    "chosen": "Google Search Console's Generative AI report added real click/CTR data (not just impressions) for AI Overviews and AI Mode, effective Dec 1, 2026 \u2014 interpreted as a way for service-business owners to check if AI search visibility is actually sending traffic",
+    "score": 82,
+    "rejected": [
+      "Instagram's Dec 2, 2026 AI-content labeling enforcement rule (relevant but less tied to core service-business lead-gen keywords)",
+      "HubSpot's 'agentic customer platform' repositioning and Breeze AI agents (too SaaS-insider, low direct actionability for a local shop owner)",
+      "Google's December 2026 core update completion / January 2027 freshness update pre-announcement (evergreen core-update angle already shipped in a prior post)",
+      "GBP Q4 2026 recap (Message button, Collected Info, Q&A-to-AI shift) (each already used individually in prior posts, would read as a repeat)"
+    ],
+    "category": "news_industry"
   }
 ]

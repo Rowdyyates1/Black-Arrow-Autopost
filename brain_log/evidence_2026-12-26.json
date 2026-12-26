@@ -21,5 +21,24 @@
         "status": "verified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Based on Google's official Search Console Help documentation describing the Generative AI report update effective Dec 1, 2026.",
+    "claims": [
+      {
+        "text": "Search Console's generative AI report now shows clicks and CTR from AI Overviews and AI Mode, live since December 1, 2026",
+        "status": "verified"
+      },
+      {
+        "text": "the report does not separately track phone calls or map clicks from Google Business Profile",
+        "status": "verified"
+      },
+      {
+        "text": "a page with high AI impressions but low clicks suggests the AI answer already satisfied the searcher",
+        "status": "informed_interpretation"
+      }
+    ]
   }
 ]
