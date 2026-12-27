@@ -53,5 +53,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "general_pattern",
+    "disclosure": "Example reply is illustrative, not a real client exchange. The claim about expanding review-reply automation reflects a general industry trend, not a specific verified product launch.",
+    "claims": [
+      {
+        "text": "Review management software increasingly includes automated reply features",
+        "status": "qualified"
+      },
+      {
+        "text": "Specific, keyword-rich review replies (naming the service and location) read better to future customers than generic thank-yous and clarify what the business does and where",
+        "status": "qualified"
+      },
+      {
+        "text": "The sample reply text used to illustrate the formula",
+        "status": "illustrative"
+      }
+    ]
   }
 ]

@@ -8,5 +8,15 @@
       "CRM lead-intake tagging demonstration (saturated framework space this cycle)"
     ],
     "category": "demonstrations_walkthroughs"
+  },
+  {
+    "chosen": "Rising review-reply automation as the hook for a teachable 3-part, keyword-rich review-reply script",
+    "score": 84,
+    "rejected": [
+      "A pure news recap of review-reply automation with no teachable script (less actionable, fails Education-category bar)",
+      "Reusing the Cochrane-backed two-text no-show reminder script (already shipped)",
+      "A quiz-funnel lead-qualification walkthrough (already shipped)"
+    ],
+    "category": "education_informative"
   }
 ]
