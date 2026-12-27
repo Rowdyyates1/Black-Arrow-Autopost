@@ -38,7 +38,8 @@ jobs:
           pip install -q pillow
           git config user.name "blackarrow-bot"
           git config user.email "bot@users.noreply.github.com"
-      - run: python -m unittest discover -s v2/tests -q
+      - if: env.JOB != 'check_token'
+        run: python -W ignore -m unittest discover -s v2/tests -b
       - if: env.JOB == 'check_token'
         run: |
           set +e
@@ -54,4 +55,5 @@ jobs:
       - if: env.JOB == 'results' || (github.event_name == 'schedule' && startsWith(github.event.schedule, '17'))
         run: |
           python v2/results.py
-          git add v2/results.json && git commit -qm "v2: results" && git pull -q --rebase && git push -q || echo "no new results"
+          python v2/learn.py
+          git add v2/results.json v2/plan.json && git commit -qm "v2: results" && git pull -q --rebase && git push -q || echo "no new results"

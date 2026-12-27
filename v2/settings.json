@@ -8,6 +8,7 @@
   "hold_after_block_hours": 72,
   "source_max_age_days": 45,
   "approver": "Rowdy",
+  "live_keywords": [],
   "approved_process_names": [],
   "approved_client_names": [],
   "brand_words": ["black arrow", "goblackarrow", "blackarrow"],

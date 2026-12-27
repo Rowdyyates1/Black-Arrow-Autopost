@@ -101,7 +101,7 @@ def main(now=None):
         return 0
     folder, p, mark = got
     lead = p.get("cover") or p["media"][0]
-    e = {"id": p["id"], "format": p["format"], "pillar": p["pillar"], "stage": p["stage"], "at": now.isoformat(),
+    e = {"id": p["id"], "format": p["format"], "pillar": p["pillar"], "stage": p["stage"], "bet": p["bet"], "tags": p["tags"], "at": now.isoformat(),
          "state": "preparing", "fingerprint": mark, "picture": gate.picture_hash(os.path.join(folder, lead)),
          "hook_key": re.sub(r"\W+", " ", p["hook"].lower()).strip()}
     asked = False

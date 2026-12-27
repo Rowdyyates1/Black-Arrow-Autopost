@@ -22,6 +22,8 @@ HYPE = r"\b(game.?chang\w*|unlock|supercharge|skyrocket|crush(ing)? it|revolutio
 PROMISE = [r"\bguarantee\w*", r"\b(double|triple|10x|5x|3x)\b", r"\byou('ll| will) (get|make|earn|book|close|see)\b",
            r"\b\w+ (new |more |extra )?(clients|patients|leads|customers|cases|calls|jobs|bookings) (a|per|every|each) (day|week|month|year)\b",
            r"\brisk.?free\b", r"\bno risk\b", r"\bproven to\b"]
+UNPROFESSIONAL = r"\b(bro|bruh|lol|lmao|insane|crazy|hustle|grind(ing)?|hack(s|ed)?|cheat code|(six|seven|6|7).?figures?|make money|get rich|literally|fire|sus|slay|no cap)\b"
+EMOJI = "[\U0001F000-\U0001FAFF\u2600-\u27BF]"
 DISCOUNT = r"(\b\d+ ?% off\b|\bdiscount\w*|\bon sale\b|\bpromo code\b|\bcoupon\b|\bhalf price\b|\bfree trial\b)"
 SCARCE = r"\b(only|last|just) \w+ (spots?|seats?|places?|openings?) (left|remaining|available)\b|\b(ends|closes) (today|tonight|soon)\b"
 NUMWORD = r"\b(one|two|three|four|five|six|seven|eight|nine) (in|out of) (two|three|four|five|six|seven|eight|nine|ten)\b|\b(half|most|majority) of\b"
@@ -66,6 +68,11 @@ def check_tags(post, cfg):
         bad.append(f"unknown pillar: {p}")
     elif not isinstance(s, str) or s not in PILLARS[p]:
         bad.append(f"stage '{s}' does not belong in '{p}' (one stage only)")
+    if post.get("bet") not in ("proven", "remix", "wild"):
+        bad.append("not marked proven, remix or wild")
+    for t in ("hook_style", "topic", "look"):
+        if not (post.get("tags") or {}).get(t):
+            bad.append(f"no '{t}' tag, so we couldn't learn from it")
     if post.get("format") == "trial_reel" and p != "top":
         bad.append("trial reels are for the top pillar only")
     if p == "value" and len(post.get("teaches") or []) < 3:
@@ -90,7 +97,9 @@ def check_words(post, cfg, today):
         bad.append("has placeholder or broken text")
     if text.count("!") > 1:
         bad.append("too many exclamation points")
-    for rx, why in [(HYPE, "hype words"), (DISCOUNT, "a discount"), (SCARCE, "a scarcity claim")]:
+    if re.search(EMOJI, text):
+        bad.append("has an emoji")
+    for rx, why in [(UNPROFESSIONAL, "a word a lawyer or doctor would wince at"), (HYPE, "hype words"), (DISCOUNT, "a discount"), (SCARCE, "a scarcity claim")]:
         m = re.search(rx, low)
         if m:
             bad.append(f"has {why}: '{m.group(0)}'")
@@ -110,6 +119,15 @@ def check_words(post, cfg, today):
         bad.append(f"{post['pillar']} posts can't name us in the words")
     if post.get("pillar") == "value" and re.search(r"\b(book (a|your)|dm us|message us|work with us|hire us|sign up)\b", low):
         bad.append("value posts teach, they don't pitch")
+    asks = re.search(r"\b(comment|reply|dm|send|message)\b[^.\n]{0,40}?\b([A-Z]{3,})\b", text, re.I) if re.search(r"\b[A-Z]{3,}\b", text) else None
+    word = (post.get("keyword") or {}).get("word")
+    if word or (asks and asks.group(2).isupper()):
+        if word not in cfg["live_keywords"]:
+            bad.append(f"asks people for a keyword that isn't switched on: {word or asks.group(2)}")
+        elif word not in text:
+            bad.append(f"the keyword {word} isn't in the post")
+        if not (post.get("tags") or {}).get("offer"):
+            bad.append("keyword posts need an 'offer' tag")
     # every figure needs a source somebody opened
     claims = post.get("claims") or []
     covered = " | ".join(str(c.get("text", "")).lower() for c in claims)
@@ -239,6 +257,10 @@ def check_repeats(folder, post, ledger):
             bad.append(f"same hook as {e['id']}")
         if ph and e.get("picture") and sum(a != b for a, b in zip(ph, e["picture"])) <= 10:
             bad.append(f"looks the same as {e['id']}")
+    if post.get("bet") == "wild":
+        past = {(t, v) for e in ledger.get("posts", {}).values() for t, v in (e.get("tags") or {}).items()}
+        if past and all((t, v) in past for t, v in (post.get("tags") or {}).items() if t != "offer"):
+            bad.append("marked wild but nothing in it is new")
     return bad
 
 def check_reviews(post, mark):

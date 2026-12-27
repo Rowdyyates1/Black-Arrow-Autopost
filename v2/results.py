@@ -40,8 +40,12 @@ def main():
     for e in led["posts"].values():
         if e["state"] == "posted" and (now - publish.when(e)).days <= 30:
             m = pull(e["media_id"], REEL if "reel" in e["format"] else FEED)
-            old[e["id"]] = {"pillar": e["pillar"], "stage": e["stage"], "hours": round((now - publish.when(e)).total_seconds() / 3600),
-                            "numbers": m, "score": round(score(e["pillar"], m), 1)}
+            hrs, sc = (now - publish.when(e)).total_seconds() / 3600, round(score(e["pillar"], m), 1)
+            keep = {k: v for k, v in old.get(e["id"], {}).items() if k == "day3"}
+            if hrs >= 72 and "day3" not in keep and m:
+                keep["day3"] = sc          # everyone is judged at the same age
+            old[e["id"]] = {**keep, "pillar": e["pillar"], "stage": e["stage"], "hours": round(hrs),
+                            "numbers": m, "score": sc}
     with open(OUT, "w") as f:
         json.dump(old, f, indent=1, sort_keys=True)
     for k, v in sorted(old.items(), key=lambda kv: (kv[1]["pillar"], -kv[1]["score"])):

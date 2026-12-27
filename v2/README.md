@@ -8,6 +8,11 @@ Three jobs, kept apart on purpose.
 
 Five pillars: top (viral), value (pure teaching, no pitch), middle, bottom, appreciation.
 
+Learning (`v2/learn.py`, after each daily results pull)
+- Posts are judged against their own pillar, at 3 days old. No winner is called with fewer than 5 posts.
+- The next batch is about 60% proven (change one thing), 20% remix, 20% wild cards that must use something new.
+- Anything used 3 times in the last 10 posts rests. Wild cards pass the same gate as everything else.
+
 Safety
 - Trial reels start at 2 a day, then 3 after a week, then 5 after two weeks. At least 3 hours between posts.
 - If Meta reports spam, limits, a restriction or a bad token, everything stops until a person clears it.

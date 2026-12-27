@@ -4,7 +4,7 @@ V2 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, V2)
 os.environ.update(IG_ACCESS_TOKEN="SECRETTOKEN", IG_USER_ID="1", PUBLIC_BASE="https://x.test/main")
 os.environ.pop("GITHUB_ACTIONS", None)
-import gate, meta, publish
+import gate, learn, meta, publish
 
 TODAY = datetime.date(2026, 12, 27)
 NOW = datetime.datetime(2026, 12, 27, 17, tzinfo=datetime.timezone.utc)
@@ -14,12 +14,12 @@ TMP = tempfile.mkdtemp()
 def ff(*a):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
 
-def video(name, src="testsrc2=s=1080x1920:r=30:d=4", vol="-14", extra=()):
-    ff("-f", "lavfi", "-i", src, "-f", "lavfi", "-i", "anoisesrc=d=4:c=pink:r=48000", "-af", f"loudnorm=I={vol}:TP=-2:LRA=7",
+def video(name, src="testsrc2=s=1080x1920:r=30:d=4", gain="-10.5dB", extra=()):
+    ff("-f", "lavfi", "-i", src, "-f", "lavfi", "-i", "sine=f=330:r=48000:d=4", "-af", f"volume=18dB,volume={gain}",
        "-ar", "48000", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac", *extra, "-shortest", os.path.join(TMP, name))
 
 def setUpModule():
-    video("good.mp4"); video("loud.mp4", vol="-6"); video("quiet.mp4", vol="-30"); video("small.mp4", src="testsrc2=s=720x1280:r=30:d=4")
+    video("good.mp4"); video("loud.mp4", gain="6dB"); video("quiet.mp4", gain="-25dB"); video("small.mp4", src="testsrc2=s=720x1280:r=30:d=4")
     video("frozen.mp4", src="color=c=0x336699:s=1080x1920:r=30:d=4"); video("black.mp4", src="color=c=black:s=1080x1920:r=30:d=4")
     ff("-f", "lavfi", "-i", "testsrc2=s=1080x1920", "-frames:v", "1", os.path.join(TMP, "cover.jpg"))
     ff("-f", "lavfi", "-i", "testsrc2=s=1080x1350", "-frames:v", "1", os.path.join(TMP, "a.jpg"))
@@ -41,7 +41,8 @@ class Base(unittest.TestCase):
         d = os.path.join(self.q, pid); os.makedirs(d)
         p = {"pillar": "top", "stage": "unaware", "format": "trial_reel", "desire": "to be answered", "hook": f"still waiting {pid}",
              "next_step": "follow", "caption": "some people are still on hold.", "on_screen": ["still waiting for them to get back to me"],
-             "media": ["v.mp4"], "cover": "cover.jpg", "audio": {"source": "epidemic"}}
+             "media": ["v.mp4"], "cover": "cover.jpg", "audio": {"source": "epidemic"}, "bet": "proven",
+             "tags": {"hook_style": "quiet joke", "topic": "slow replies", "look": "candlelit"}}
         p.update(over)
         if p["format"] in ("reel", "trial_reel"):
             shutil.copy(os.path.join(TMP, video), os.path.join(d, "v.mp4")); shutil.copy(os.path.join(TMP, "cover.jpg"), d)
@@ -79,7 +80,7 @@ class Gate(Base):
                 ("Only two spots left.", "scarcity"), ("Simple \u2014 and quiet.", "dash"), ("A game-changer.", "hype"),
                 ("Call 303 555 0123.", "phone number"), ("jane@clinic.com asked us.", "email"), ("How Paragon did it.", "names a client"),
                 ("Most of them never reply.", "no source"), ("One in four firms never reply.", "no source"), ("It takes 13 minutes.", "no source"),
-                ("Hi {{first_name}}", "placeholder")]):
+                ("Hi {{first_name}}", "placeholder"), ("This is insane.", "wince"), ("Look at this \U0001F525", "emoji"), ("Comment GUIDE and it is yours.", "isn't switched on")]):
             with self.subTest(cap):
                 self.has(self.bad(self.make(f"w{i}", caption=cap, **page)), why)
 
@@ -105,6 +106,18 @@ class Gate(Base):
         self.has(self.bad(self.make("k2", **{**v, "teaches": ["one"]})), "teach at least three")
         self.has(self.bad(self.make("k3", **{**v, "caption": "Message us to start."})), "don't pitch")
         self.has(self.bad(self.make("k4", **{**v, "caption": "At Black Arrow we know."})), "can't name us")
+
+    def test_keyword_posts_work_in_every_lane_once_live(self):
+        tags = {"hook_style": "a", "topic": "b", "look": "c", "offer": "guide"}
+        for i, (pl, st) in enumerate([("top", "unaware"), ("value", "solution"), ("middle", "problem"), ("bottom", "product")]):
+            d = self.make(f"g{i}", pillar=pl, stage=st, format="image", media=["a.jpg"], caption="Comment GUIDE and it's yours.", keyword={"word": "GUIDE"}, tags=tags, teaches=[1, 2, 3])
+            self.assertEqual(self.bad(d, live_keywords=["GUIDE"]), []); self.has(self.bad(d), "isn't switched on")
+
+    def test_wild_has_to_be_new_and_everything_is_tagged(self):
+        led = {"posts": {"old": {"id": "old", "tags": {"hook_style": "quiet joke", "topic": "slow replies", "look": "candlelit"}}}}
+        self.has(self.bad(self.make("x1", bet="wild"), ledger=led), "nothing in it is new")
+        self.assertEqual(self.bad(self.make("x2", bet="wild", tags={"hook_style": "quiet joke", "topic": "slow replies", "look": "one long shot"}), ledger=led), [])
+        self.has(self.bad(self.make("x3", tags={})), "couldn't learn"); self.has(self.bad(self.make("x4", bet=None)), "not marked")
 
     def test_unapproved_process_name(self):
         self.has(self.bad(self.make(process="Some New Name")), "process name not approved")
@@ -203,6 +216,36 @@ class Publish(Base):
         self.assertIsNone(publish.room(t, led(e(4), e(8), e(12), e(24 * 20)), CFG, NOW))
         self.assertIn("5 of 5", publish.room(t, led(e(4), e(8), e(12), e(16), e(20), e(24 * 20)), CFG, NOW))
         self.assertIn("1 of 1", publish.room(pg, led(e(4, "image")), CFG, NOW))
+
+class Learn(unittest.TestCase):
+    def posts(self, n, pillar="top"):
+        looks, ps, rs = ["candlelit", "daylight"], [], {}
+        for i in range(n):
+            ps.append({"id": str(i), "pillar": pillar, "at": f"2026-12-{i + 1:02d}T00:00:00+00:00", "tags": {"look": looks[i % 2], "topic": f"t{i}", "hook_style": f"h{i % 5}"}})
+            rs[str(i)] = {"day3": 900 + i if i % 2 == 0 else 100 + i}
+        return ps, rs
+
+    def test_finds_the_real_winner_only_with_enough_posts(self):
+        self.assertEqual(learn.rank(*self.posts(12))["top"]["best"]["look"], "candlelit")
+        self.assertFalse(learn.rank(*self.posts(4))["top"]["ready"])
+
+    def test_young_posts_do_not_count(self):
+        ps, rs = self.posts(12)
+        self.assertFalse(learn.rank(ps, {k: {"score": 5} for k in rs})["top"]["ready"])
+
+    def test_one_lucky_post_is_not_a_winner(self):
+        ps, rs = self.posts(12); rs["3"]["day3"] = 99999
+        self.assertNotIn("topic", learn.rank(ps, rs)["top"]["best"])
+
+    def test_always_some_wild_and_never_stale(self):
+        for n in (0, 4, 12, 24):
+            ps, rs = self.posts(n)
+            for seed in range(20):
+                p = learn.plan(ps, rs, 10, seed)
+                self.assertEqual(sum(s["bet"] == "wild" for s in p["next"]), 2)
+                self.assertGreaterEqual(len({s["pillar"] for s in p["next"]}), 3)
+                self.assertFalse(any(f"look: {s['keep'].get('look')}" in p["resting"] for s in p["next"]))
+        self.assertIn("look: candlelit", learn.resting(self.posts(12)[0]))
 
 if __name__ == "__main__":
     unittest.main()
