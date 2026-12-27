@@ -1,0 +1,103 @@
+{
+ "already_used": {
+  "hook_style": [],
+  "look": [],
+  "offer": [],
+  "topic": []
+ },
+ "by_pillar": {
+  "appreciation": {
+   "best": {},
+   "posts": 0,
+   "ready": false,
+   "scores": {}
+  },
+  "bottom": {
+   "best": {},
+   "posts": 0,
+   "ready": false,
+   "scores": {}
+  },
+  "middle": {
+   "best": {},
+   "posts": 0,
+   "ready": false,
+   "scores": {}
+  },
+  "top": {
+   "best": {},
+   "posts": 0,
+   "ready": false,
+   "scores": {}
+  },
+  "value": {
+   "best": {},
+   "posts": 0,
+   "ready": false,
+   "scores": {}
+  }
+ },
+ "next": [
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "value"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "middle"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "top"
+  },
+  {
+   "bet": "wild",
+   "do": "Try a hook style, topic or look that is not in already_used. Same quality gate, no exceptions.",
+   "keep": {},
+   "pillar": "value"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "top"
+  },
+  {
+   "bet": "wild",
+   "do": "Try a hook style, topic or look that is not in already_used. Same quality gate, no exceptions.",
+   "keep": {},
+   "pillar": "top"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "top"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "top"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "middle"
+  },
+  {
+   "bet": "remix",
+   "do": "No clear winner here yet. Pick a mix this pillar has used least.",
+   "keep": {},
+   "pillar": "value"
+  }
+ ],
+ "resting": []
+}
