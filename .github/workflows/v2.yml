@@ -3,6 +3,8 @@ name: New poster
 on:
   schedule:
     - cron: "17 14,17,20,23,2 * * *"
+  push:
+    branches: [claude/token-check]   # a push here runs the read only token test
   workflow_dispatch:
     inputs:
       job:
@@ -26,7 +28,7 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       PUBLIC_BASE: https://raw.githubusercontent.com/${{ github.repository }}/main
-      JOB: ${{ inputs.job || 'publish' }}
+      JOB: ${{ github.event_name == 'push' && 'check_token' || inputs.job || 'publish' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,7 +40,13 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
       - run: python -m unittest discover -s v2/tests -q
       - if: env.JOB == 'check_token'
-        run: python v2/check_token.py
+        run: |
+          set +e
+          python v2/check_token.py > v2/token_check.txt 2>&1
+          code=$?
+          cat v2/token_check.txt
+          git add v2/token_check.txt && git commit -qm "v2: token check" && git push -q
+          exit $code
       - if: env.JOB == 'gate_only'
         run: python v2/gate.py
       - if: env.JOB == 'publish'
