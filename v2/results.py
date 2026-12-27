@@ -27,6 +27,8 @@ def score(pillar, m):
         return (m.get("reach") or 0) * (1 + 10 * (m.get("shares") or 0) / r)
     if pillar == "middle":
         return 1000 * ((m.get("saved") or 0) + 2 * (m.get("follows") or 0) + (m.get("profile_visits") or 0)) / r
+    if pillar == "value":              # worth keeping, worth passing on
+        return 1000 * (2 * (m.get("saved") or 0) + 2 * (m.get("shares") or 0) + (m.get("follows") or 0)) / r
     if pillar == "bottom":             # messages aren't in Meta's post numbers, so count them by hand or in HighLevel
         return 1000 * ((m.get("profile_visits") or 0) + 3 * (m.get("comments") or 0)) / r
     return 1000 * ((m.get("likes") or 0) + 3 * (m.get("shares") or 0)) / r

@@ -6,6 +6,8 @@ Three jobs, kept apart on purpose.
 2. **Gate.** `v2/gate.py` checks tags, words, figures, media, repeats, two separate reviews and approval. One failure holds the post.
 3. **Post.** `v2/publish.py` runs on GitHub five times a day and sends at most one passing post per run.
 
+Five pillars: top (viral), value (pure teaching, no pitch), middle, bottom, appreciation.
+
 Safety
 - Trial reels start at 2 a day, then 3 after a week, then 5 after two weeks. At least 3 hours between posts.
 - If Meta reports spam, limits, a restriction or a bad token, everything stops until a person clears it.

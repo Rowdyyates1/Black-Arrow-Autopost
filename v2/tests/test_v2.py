@@ -99,6 +99,13 @@ class Gate(Base):
         self.has(self.bad(self.make("t3", stage=["unaware", "problem"])), "does not belong")
         self.has(self.bad(self.make("t4", pillar="bottom", stage="most")), "trial reels are for the top")
 
+    def test_value_posts_teach_and_never_pitch(self):
+        v = dict(pillar="value", stage="solution", format="carousel", media=["a.jpg", "b.jpg"], caption="Save this for later.", teaches=["one", "two", "three"])
+        self.assertEqual(self.bad(self.make("k1", **v)), [])
+        self.has(self.bad(self.make("k2", **{**v, "teaches": ["one"]})), "teach at least three")
+        self.has(self.bad(self.make("k3", **{**v, "caption": "Message us to start."})), "don't pitch")
+        self.has(self.bad(self.make("k4", **{**v, "caption": "At Black Arrow we know."})), "can't name us")
+
     def test_unapproved_process_name(self):
         self.has(self.bad(self.make(process="Some New Name")), "process name not approved")
 

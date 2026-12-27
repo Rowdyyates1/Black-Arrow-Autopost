@@ -11,6 +11,7 @@ import datetime, glob, hashlib, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PILLARS = {"top": {"unaware", "problem"}, "middle": {"problem", "solution"},
+           "value": {"unaware", "problem", "solution"},
            "bottom": {"product", "most"}, "appreciation": {"unaware", "problem", "solution", "product", "most"}}
 FORMATS = {"trial_reel", "reel", "carousel", "image"}
 TAGS = ("pillar", "stage", "desire", "hook", "next_step")
@@ -67,6 +68,8 @@ def check_tags(post, cfg):
         bad.append(f"stage '{s}' does not belong in '{p}' (one stage only)")
     if post.get("format") == "trial_reel" and p != "top":
         bad.append("trial reels are for the top pillar only")
+    if p == "value" and len(post.get("teaches") or []) < 3:
+        bad.append("a value post has to teach at least three things, listed under 'teaches'")
     if post.get("process") and post["process"] not in cfg["approved_process_names"]:
         bad.append(f"process name not approved yet: {post['process']}")
     return bad
@@ -103,8 +106,10 @@ def check_words(post, cfg, today):
         bad.append(f"names a client without written OK: {named[0]}")
     if post.get("uses_client_result") and not (post.get("client_ok") or {}).get("where"):
         bad.append("uses a client's result with no record of their written OK")
-    if post.get("pillar") == "top" and any(w in low for w in cfg["brand_words"]):
-        bad.append("top posts can't name us")
+    if post.get("pillar") in ("top", "value") and any(w in low for w in cfg["brand_words"]):
+        bad.append(f"{post['pillar']} posts can't name us in the words")
+    if post.get("pillar") == "value" and re.search(r"\b(book (a|your)|dm us|message us|work with us|hire us|sign up)\b", low):
+        bad.append("value posts teach, they don't pitch")
     # every figure needs a source somebody opened
     claims = post.get("claims") or []
     covered = " | ".join(str(c.get("text", "")).lower() for c in claims)
