@@ -1,0 +1,8 @@
+Account: @goblackarrow, 7440 followers, 222 posts
+yes  instagram_basic
+yes  instagram_content_publish
+yes  pages_read_engagement
+yes  pages_show_list
+yes  instagram_manage_insights
+Posts used in the last day: 0 of 100
+TOKEN WORKS
