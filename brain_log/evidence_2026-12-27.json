@@ -1,0 +1,34 @@
+[
+  {
+    "format": "reel",
+    "class": null,
+    "disclosure": "",
+    "claims": [
+      {
+        "claim": "Referrals are passing paid ads as the top source for service businesses",
+        "status": "rewritten",
+        "support": "general_industry_pattern"
+      },
+      {
+        "claim": "Most owners can't name who sent their last job",
+        "status": "supported",
+        "support": "general_pattern"
+      },
+      {
+        "claim": "Black Arrow tags every lead and tracks referrals automatically",
+        "status": "supported",
+        "support": "product_feature"
+      },
+      {
+        "claim": "Full platform, 14 days free, no card required",
+        "status": "supported",
+        "support": "offer_terms"
+      },
+      {
+        "claim": "Refer a business and both get a free month upon subscription",
+        "status": "supported",
+        "support": "offer_terms"
+      }
+    ]
+  }
+]
