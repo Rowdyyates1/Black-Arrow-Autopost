@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Pulls results and ranks each post against others at the same stage, by that stage's own job."""
+"""Pulls each post's numbers and keeps three snapshots: at 1 day, 3 days and 7 days.
+
+1 day is only for spotting trouble. 3 days is what posts are judged on. 7 days is the recheck.
+Every snapshot is taken once and never changed, so all posts are judged at the same age.
+"""
 import datetime, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import meta, publish
+import gate, meta, publish
 
-OUT = os.path.join(publish.HERE, "results.json")
+OUT = os.path.join(gate.PRIVATE, "results.json")
 REEL = ["reach", "views", "shares", "saved", "likes", "comments", "reposts", "ig_reels_avg_watch_time", "reels_skip_rate"]
 FEED = ["reach", "views", "shares", "saved", "likes", "comments", "reposts", "follows", "profile_visits"]
 
@@ -21,35 +25,29 @@ def pull(mid, names):
             pass
     return got
 
-def score(pillar, m):
-    r = max(1, m.get("reach") or 0)
-    if pillar == "top":
-        return (m.get("reach") or 0) * (1 + 10 * (m.get("shares") or 0) / r)
-    if pillar == "middle":
-        return 1000 * ((m.get("saved") or 0) + 2 * (m.get("follows") or 0) + (m.get("profile_visits") or 0)) / r
-    if pillar == "value":              # worth keeping, worth passing on
-        return 1000 * (2 * (m.get("saved") or 0) + 2 * (m.get("shares") or 0) + (m.get("follows") or 0)) / r
-    if pillar == "bottom":             # messages aren't in Meta's post numbers, so count them by hand or in HighLevel
-        return 1000 * ((m.get("profile_visits") or 0) + 3 * (m.get("comments") or 0)) / r
-    return 1000 * ((m.get("likes") or 0) + 3 * (m.get("shares") or 0)) / r
+def snapshot(row, hours, numbers, cfg):
+    """Adds the snapshots that are due. A late pull is thrown away instead of being passed off as on time."""
+    L = cfg["learning"]
+    for name, at, late in (("day1", L["alert_hours"], 24), ("day3", L["decide_hours"], 36), ("day7", L["recheck_hours"], 48)):
+        if name not in row and at <= hours < at + late and numbers.get("reach") is not None:
+            row[name] = numbers
+    return row
 
 def main():
-    led = publish.load()
-    old = json.load(open(OUT)) if os.path.exists(OUT) else {}
-    now = datetime.datetime.now(publish.UTC)
+    cfg = gate.settings()
+    if not cfg["private_loaded"]:
+        print("the private folder isn't connected, so there is nowhere to keep results")
+        return
+    led, now = publish.load(), datetime.datetime.now(publish.UTC)
+    rows = json.load(open(OUT)) if os.path.exists(OUT) else {}
     for e in led["posts"].values():
-        if e["state"] == "posted" and (now - publish.when(e)).days <= 30:
+        hours = (now - publish.when(e)).total_seconds() / 3600
+        if e["state"] == "posted" and hours <= 24 * 10:
             m = pull(e["media_id"], REEL if "reel" in e["format"] else FEED)
-            hrs, sc = (now - publish.when(e)).total_seconds() / 3600, round(score(e["pillar"], m), 1)
-            keep = {k: v for k, v in old.get(e["id"], {}).items() if k == "day3"}
-            if hrs >= 72 and "day3" not in keep and m:
-                keep["day3"] = sc          # everyone is judged at the same age
-            old[e["id"]] = {**keep, "pillar": e["pillar"], "stage": e["stage"], "hours": round(hrs),
-                            "numbers": m, "score": sc}
+            rows[e["id"]] = snapshot({**rows.get(e["id"], {}), "latest": m, "hours": round(hours)}, hours, m, cfg)
     with open(OUT, "w") as f:
-        json.dump(old, f, indent=1, sort_keys=True)
-    for k, v in sorted(old.items(), key=lambda kv: (kv[1]["pillar"], -kv[1]["score"])):
-        print(v["pillar"], v["score"], k, v["numbers"])
+        json.dump(rows, f, indent=1, sort_keys=True)
+    print(f"{len(rows)} posts have numbers")
 
 if __name__ == "__main__":
     main()

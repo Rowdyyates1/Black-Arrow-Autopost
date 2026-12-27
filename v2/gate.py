@@ -1,27 +1,40 @@
 #!/usr/bin/env python3
 """The quality gate. A post goes out only if every check passes.
 
-Two people-style reviews and any approval are tied to a fingerprint of the exact
-caption, on screen words and media. Change one byte and the post has to be
-reviewed and approved again.
+Hold: never goes out like that. Flag: a style rule, goes out only if the second reviewer
+writes down why it is fine ("flags_ok" in the review).
 
-    python v2/gate.py v2/queue/<post>      prints what failed, exit code 1 on any failure
+The two reviews and any approval are tied to a fingerprint of the whole post: words, media,
+labels, sources, captions and sound check. Change one byte and it has to be reviewed and
+approved again.
+
+    python v2/gate.py <post folder>      prints what failed, exit code 1 on any failure
 """
 import datetime, glob, hashlib, json, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import copy_rules, cuts, look
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Queue, results, plan and client names live here. This repo is public, so the folder is never committed to it.
+PRIVATE = os.environ.get("POSTER_PRIVATE") or os.path.join(HERE, "private")
 PILLARS = {"top": {"unaware", "problem"}, "middle": {"problem", "solution"},
            "value": {"unaware", "problem", "solution"},
            "bottom": {"product", "most"}, "appreciation": {"unaware", "problem", "solution", "product", "most"}}
 FORMATS = {"trial_reel", "reel", "carousel", "image"}
+BETS = ("proven", "remix", "wild", "holdout")
 TAGS = ("pillar", "stage", "desire", "hook", "next_step")
 LOOKS = ("hands_and_bodies", "faces", "text_spelled_right", "nothing_warped", "no_flicker_or_jumps",
-         "nothing_unsafe_or_offensive", "no_real_person_or_brand", "on_brand", "would_not_embarrass_us", "audio_ok")
+         "nothing_unsafe_or_offensive", "no_real_person_or_brand", "on_brand", "would_not_embarrass_us", "audio_ok",
+         "original_no_watermark", "ai_label_right", "nothing_invented", "no_private_details_in_background",
+         "starts_on_the_thing", "one_idea")
+AI_LOOKS = ("hands", "teeth", "eyes", "text", "shadows", "motion")
+JOKE_LOOKS = ("no_target", "no_patients_or_clients", "point_survives_a_flop")
 
 HYPE = r"\b(game.?chang\w*|unlock|supercharge|skyrocket|crush(ing)? it|revolutioni[sz]\w*|next level|secret sauce|elevate your|dominate)\b"
 PROMISE = [r"\bguarantee\w*", r"\b(double|triple|10x|5x|3x)\b", r"\byou('ll| will) (get|make|earn|book|close|see)\b",
            r"\b\w+ (new |more |extra )?(clients|patients|leads|customers|cases|calls|jobs|bookings) (a|per|every|each) (day|week|month|year)\b",
-           r"\brisk.?free\b", r"\bno risk\b", r"\bproven to\b"]
+           r"\brisk.?free\b", r"\bno risk\b", r"\bproven to\b", r"\bfill your (calendar|schedule|books?|waiting room|pipeline)\b",
+           r"\bwe('ll| will|\u2019ll) (get|bring|fill|grow|book|double|win) (you|your)\b", r"\bgrow your (revenue|practice|firm|business) by\b"]
 UNPROFESSIONAL = r"\b(bro|bruh|lol|lmao|insane|crazy|hustle|grind(ing)?|hack(s|ed)?|cheat code|(six|seven|6|7).?figures?|make money|get rich|literally|fire|sus|slay|no cap)\b"
 EMOJI = "[\U0001F000-\U0001FAFF\u2600-\u27BF]"
 DISCOUNT = r"(\b\d+ ?% off\b|\bdiscount\w*|\bon sale\b|\bpromo code\b|\bcoupon\b|\bhalf price\b|\bfree trial\b)"
@@ -32,7 +45,13 @@ PERSON = [(r"[\w.+-]+@[\w-]+\.\w+", "an email address"), (r"(?<!\d)(\+?1[ .-]?)?
 
 def settings():
     with open(os.path.join(HERE, "settings.json")) as f:
-        return json.load(f)
+        cfg = json.load(f)
+    f = os.path.join(PRIVATE, "private.json")
+    cfg.update(client_words=[], approved_client_names=[], banned_phrases=[], private_loaded=os.path.exists(f))
+    if cfg["private_loaded"]:
+        with open(f) as f:
+            cfg.update(json.load(f))
+    return cfg
 
 def load(folder):
     with open(os.path.join(folder, "post.json")) as f:
@@ -41,20 +60,47 @@ def load(folder):
 def files(post):
     return list(post.get("media") or []) + ([post["cover"]] if post.get("cover") else [])
 
+def extras(folder):
+    return [n for n in ("captions.json", "sound.json") if os.path.exists(os.path.join(folder, n))]
+
 def fingerprint(folder, post):
     h = hashlib.sha256()
-    h.update(json.dumps([post.get("caption", ""), post.get("on_screen", []), post.get("format"), files(post)],
-                        ensure_ascii=False).encode())
-    for n in files(post):
+    keep = {k: v for k, v in post.items() if k not in ("id", "reviews", "approval", "forecasts")}
+    h.update(json.dumps(keep, ensure_ascii=False, sort_keys=True).encode())
+    for n in files(post) + extras(folder):
+        h.update(b"\0" + n.encode() + b"\0")
         with open(os.path.join(folder, n), "rb") as f:
             for b in iter(lambda: f.read(1 << 20), b""):
                 h.update(b)
     return h.hexdigest()
 
+def side(folder, name):
+    """captions.json or sound.json, or nothing."""
+    f = os.path.join(folder, name)
+    if not os.path.exists(f):
+        return None
+    with open(f) as f:
+        return json.load(f)
+
+def caption_lines(folder):
+    c = side(folder, "captions.json")
+    return (c.get("lines") if isinstance(c, dict) else c) or []
+
+def shown(folder, post):
+    """Everything a viewer reads."""
+    return "\n".join([post.get("caption") or ""] + list(post.get("on_screen") or []) + list(post.get("slides") or [])
+                     + [c["text"].replace("\n", " ") for c in caption_lines(folder)])
+
 def _run(*cmd):
     p = subprocess.run(cmd, capture_output=True, text=True)
     return p.stdout, p.stderr
 
+
+def _recent(day, today, limit):
+    try:
+        return 0 <= (today - datetime.date.fromisoformat(str(day))).days <= limit
+    except ValueError:
+        return False
 
 def check_tags(post, cfg):
     bad = []
@@ -68,8 +114,18 @@ def check_tags(post, cfg):
         bad.append(f"unknown pillar: {p}")
     elif not isinstance(s, str) or s not in PILLARS[p]:
         bad.append(f"stage '{s}' does not belong in '{p}' (one stage only)")
-    if post.get("bet") not in ("proven", "remix", "wild"):
-        bad.append("not marked proven, remix or wild")
+    if post.get("bet") not in BETS:
+        bad.append("not marked as one of: " + ", ".join(BETS))
+    if len(str(post.get("sent_by_to") or "").split()) < 5:
+        bad.append("doesn't say who would send this to whom")
+    if post.get("origin") not in ("original", "remade") or (post.get("origin") == "remade" and len(str(post.get("what_changed") or "")) < 20):
+        bad.append("doesn't say it's original, or what was changed to make it ours")
+    for t in ("template", "angle"):
+        if not str(post.get(t) or "").strip():
+            bad.append(f"no '{t}' on file, so we couldn't rest it")
+    scores = {f.get("run"): f.get("score") for f in post.get("forecasts") or [] if isinstance(f.get("score"), (int, float)) and 0 <= f["score"] <= 100}
+    if len(scores) < cfg["forecasts_needed"]:
+        bad.append(f"has {len(scores)} separate forecasts, needs {cfg['forecasts_needed']}")
     for t in ("hook_style", "topic", "look"):
         if not (post.get("tags") or {}).get(t):
             bad.append(f"no '{t}' tag, so we couldn't learn from it")
@@ -81,9 +137,9 @@ def check_tags(post, cfg):
         bad.append(f"process name not approved yet: {post['process']}")
     return bad
 
-def check_words(post, cfg, today):
+def check_words(post, cfg, today, written=None, spoken=""):
     bad, cap = [], post.get("caption") or ""
-    text = "\n".join([cap] + list(post.get("on_screen") or []))
+    text = (written if written is not None else "\n".join([cap] + list(post.get("on_screen") or []) + list(post.get("slides") or []))) + "\n" + spoken
     low = text.lower()
     if not cap.strip():
         bad.append("no caption")
@@ -110,8 +166,12 @@ def check_words(post, cfg, today):
     for rx, why in PERSON:
         if re.search(rx, text):
             bad.append(f"shows {why}")
-    named = [w for w in cfg["client_words"] if w in low]
-    if named and not all(w in [n.lower() for n in cfg["approved_client_names"]] for w in named):
+    if not cfg["private_loaded"]:
+        bad.append("the private list of client names isn't loaded, so nothing can be cleared")
+    if any(w.lower() in low for w in cfg["banned_phrases"]):
+        bad.append("uses a phrase that isn't approved")
+    named = [w for w in cfg["client_words"] if w.lower() in low]
+    if named and not all(w.lower() in [n.lower() for n in cfg["approved_client_names"]] for w in named):
         bad.append(f"names a client without written OK: {named[0]}")
     if post.get("uses_client_result") and not (post.get("client_ok") or {}).get("where"):
         bad.append("uses a client's result with no record of their written OK")
@@ -122,8 +182,11 @@ def check_words(post, cfg, today):
     asks = re.search(r"\b(comment|reply|dm|send|message)\b[^.\n]{0,40}?\b([A-Z]{3,})\b", text, re.I) if re.search(r"\b[A-Z]{3,}\b", text) else None
     word = (post.get("keyword") or {}).get("word")
     if word or (asks and asks.group(2).isupper()):
-        if word not in cfg["live_keywords"]:
+        live = cfg["live_keywords"].get(word) or {}
+        if not live:
             bad.append(f"asks people for a keyword that isn't switched on: {word or asks.group(2)}")
+        elif not live.get("delivers") or not _recent(live.get("tested_on"), today, cfg["keyword_test_max_age_days"]):
+            bad.append(f"nobody has tested lately that {word} really delivers")
         elif word not in text:
             bad.append(f"the keyword {word} isn't in the post")
         if not (post.get("tags") or {}).get("offer"):
@@ -144,6 +207,8 @@ def check_words(post, cfg, today):
             bad.append(f"'{name}' has no source link")
         if not (c.get("source_says") or "").strip():
             bad.append(f"'{name}' has no note of what the source says")
+        if not str(c.get("period") or "").strip():
+            bad.append(f"'{name}' doesn't say what time period it covers")
         try:
             age = (today - datetime.date.fromisoformat(c.get("opened_on"))).days
             if age < 0 or age > cfg["source_max_age_days"]:
@@ -172,8 +237,8 @@ def check_video(path):
     fps = float(n) / max(1.0, float(d))
     if not 23 <= fps <= 60:
         bad.append(f"frame rate is {fps:.1f}")
-    if not 3 <= dur <= 90:
-        bad.append(f"video is {dur:.1f} seconds, needs 3 to 90")
+    if not 3 <= dur <= 180:
+        bad.append(f"video is {dur:.1f} seconds, needs 3 to 180")
     if int(info["format"].get("size", 0)) > 95_000_000:
         bad.append("video file is over 95 MB")
     _, err = _run("ffmpeg", "-hide_banner", "-i", path, "-vf", "blackdetect=d=0.4:pix_th=0.06", "-an", "-f", "null", "-")
@@ -191,8 +256,8 @@ def check_video(path):
         tail = err[err.rfind("Summary:"):]
         i, p = re.search(r"I:\s+(-?[\d.]+|-inf) LUFS", tail), re.search(r"Peak:\s+(-?[\d.]+|-inf) dBFS", tail)
         i, p = (float(x.group(1)) if x else float("-inf") for x in (i, p))
-        if not -17 <= i <= -12:
-            bad.append(f"loudness is {i} LUFS, needs -17 to -12")
+        if not -16 <= i <= -13:
+            bad.append(f"loudness is {i} LUFS, needs -16 to -13")
         if p > -1.0:
             bad.append(f"sound peaks at {p} dB and may distort")
     return bad
@@ -245,25 +310,50 @@ def check_media(folder, post):
             bad += check_image(os.path.join(folder, n), {(1080, 1350)})
     return bad
 
-def check_repeats(folder, post, ledger):
-    bad = []
-    hook = re.sub(r"\W+", " ", (post.get("hook") or "").lower()).strip()
+def check_repeats(folder, post, ledger, cfg=None, today=None):
+    """Never the same picture twice. Same hook, layout or angle only after a rest."""
+    bad, rest = [], (cfg or settings())["learning"]["rest_days"]
+    key = lambda t: re.sub(r"\W+", " ", str(t or "").lower()).strip()
     lead = post.get("cover") or (post.get("media") or [None])[0]
     ph = picture_hash(os.path.join(folder, lead)) if lead and os.path.exists(os.path.join(folder, lead)) else None
     for e in ledger.get("posts", {}).values():
         if e.get("id") == post.get("id"):
             continue
-        if hook and hook == e.get("hook_key"):
-            bad.append(f"same hook as {e['id']}")
+        age = (today - datetime.datetime.fromisoformat(e["at"]).date()).days if today and e.get("at") else 0
+        for t, old in (("hook", e.get("hook_key")), ("template", key(e.get("template"))), ("angle", key(e.get("angle")))):
+            if key(post.get(t)) and key(post.get(t)) == old and age < rest[t]:
+                bad.append(f"same {t} as {e['id']}, needs {rest[t]} days of rest")
         if ph and e.get("picture") and sum(a != b for a, b in zip(ph, e["picture"])) <= 10:
             bad.append(f"looks the same as {e['id']}")
     if post.get("bet") == "wild":
+        if post.get("format") != "trial_reel":
+            bad.append("wild cards go out as trial reels only")
         past = {(t, v) for e in ledger.get("posts", {}).values() for t, v in (e.get("tags") or {}).items()}
         if past and all((t, v) in past for t, v in (post.get("tags") or {}).items() if t != "offer"):
             bad.append("marked wild but nothing in it is new")
     return bad
 
-def check_reviews(post, mark):
+def check_craft(folder, post, cfg):
+    """Pictures, pacing, captions and sound, measured from the finished files."""
+    if post.get("format") not in ("reel", "trial_reel"):
+        return look.check_stills(folder, post)
+    path = os.path.join(folder, post["media"][0])
+    info = _probe(path)
+    v = next(s for s in info["streams"] if s.get("codec_type") == "video")
+    n, d = (v.get("avg_frame_rate") or "30/1").split("/")
+    dur, fps = float(info["format"]["duration"]), float(n) / max(1.0, float(d))
+    snd, lines = side(folder, "sound.json") or {}, caption_lines(folder)
+    said = snd.get("words") or []
+    changes = [c for c in cuts.shot_changes(path, post.get("cuts") or []) if c < dur - 0.1]
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return (look.check_video(path, post, dur, lines, cfg["brand_words"]) + cuts.check_pace(post, dur, changes, said)
+            + cuts.check_captions(post, lines, said, fps, changes, cfg["known_terms"])
+            + cuts.check_sound(post, h.hexdigest(), snd, cuts.samples(path), changes))
+
+def check_reviews(post, mark, flags=()):
     bad, seen = [], {}
     for r in post.get("reviews") or []:
         if r.get("fingerprint") == mark:
@@ -278,6 +368,18 @@ def check_reviews(post, mark):
                 bad.append(f"{who} did not pass: {k}")
         if len((r.get("saw") or "").strip()) < 40:
             bad.append(f"{who} review doesn't say what was actually seen")
+    c = seen.get("checker") or {}
+    if post.get("format") in ("reel", "trial_reel") and c and not isinstance(c.get("paid_at"), (int, float)):
+        bad.append("checker didn't say at what second the promise is paid")
+    if set((post.get("ai") or {}).get("used_for") or []) & {"image", "video", "person"} and c:
+        a = c.get("ai_check") or {}
+        if any(a.get(k) is not True for k in AI_LOOKS) or (a.get("zoom") or 0) < 200 or (a.get("seconds") or 0) < 20:
+            bad.append("checker hasn't done the close look for AI mistakes: every part, at 200% zoom, for 20 seconds")
+    if post.get("humor") and c and any((c.get("joke") or {}).get(k) is not True for k in JOKE_LOOKS):
+        bad.append("checker didn't clear the joke")
+    for rule, why in flags:
+        if len(str((c.get("flags_ok") or {}).get(rule[1:]) or "").strip()) < 20:
+            bad.append(f"{why} [flag {rule[1:]}: fix it, or the checker writes why it's fine]")
     if len(seen) == 2 and seen["maker"].get("run") == seen["checker"].get("run"):
         bad.append("the same run made it and checked it")
     return bad
@@ -294,25 +396,32 @@ def check_permission(post, mark, cfg):
 def run(folder, ledger=None, cfg=None, today=None, permission=True):
     cfg, today = cfg or settings(), today or datetime.date.today()
     post = load(folder)
-    bad = check_tags(post, cfg) + check_words(post, cfg, today)
+    post.setdefault("id", os.path.basename(os.path.abspath(folder)))
+    if post.get("format") == "image" and not post.get("slides"):
+        post["slides"] = ["\n".join(post.get("on_screen") or [])]
     media = check_media(folder, post)
-    bad += media
     if any(m.startswith(("missing file", "media must")) for m in media):
-        return bad, None
-    mark = fingerprint(folder, post)
-    bad += check_repeats(folder, post, ledger or {}) + check_reviews(post, mark)
+        return check_tags(post, cfg) + check_words(post, cfg, today) + media, None
+    written, spoken = shown(folder, post), (side(folder, "sound.json") or {}).get("text") or ""
+    bad = check_tags(post, cfg) + check_words(post, cfg, today, written, spoken) + media
+    found = copy_rules.check(post, cfg, written, spoken) + copy_rules.check_proof(post, cfg, written) + look.check_ai(folder, post, files(post))
+    if post.get("format") in FORMATS and not any("can't be" in m or "needs exactly one" in m for m in media):
+        found += check_craft(folder, post, cfg)
+    bad += [why for rule, why in found if not rule.startswith("?")]
+    mark = fingerprint(folder, load(folder))
+    bad += check_repeats(folder, post, ledger or {}, cfg, today) + check_reviews(post, mark, [f for f in found if f[0].startswith("?")])
     if permission:
         bad += check_permission(post, mark, cfg)
     return bad, mark
 
 if __name__ == "__main__":
     fails = 0
-    for d in sys.argv[1:] or sorted(glob.glob(os.path.join(HERE, "queue", "*"))):
+    for d in sys.argv[1:] or sorted(glob.glob(os.path.join(PRIVATE, "queue", "*"))):
         if not os.path.isdir(d):
             continue
         bad, mark = run(d)
         fails += bool(bad)
         print(("HOLD " if bad else "PASS ") + os.path.basename(d.rstrip("/")) + f"  {str(mark)[:12]}")
-        for b in bad:
-            print("   - " + b)
+        for b in bad if not os.environ.get("GITHUB_ACTIONS") else [f"{len(bad)} reasons, run it on your own computer to read them"] * bool(bad):
+            print("   - " + b)             # the run log on GitHub is public too
     sys.exit(1 if fails else 0)
