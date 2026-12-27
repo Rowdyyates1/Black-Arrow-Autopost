@@ -1,0 +1,49 @@
+name: New poster
+
+on:
+  schedule:
+    - cron: "17 14,17,20,23,2 * * *"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: What to run
+        type: choice
+        options: [check_token, gate_only, publish, results]
+        default: check_token
+
+permissions:
+  contents: write
+
+concurrency:
+  group: new-poster
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      PUBLIC_BASE: https://raw.githubusercontent.com/${{ github.repository }}/main
+      JOB: ${{ inputs.job || 'publish' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow
+          git config user.name "blackarrow-bot"
+          git config user.email "bot@users.noreply.github.com"
+      - run: python -m unittest discover -s v2/tests -q
+      - if: env.JOB == 'check_token'
+        run: python v2/check_token.py
+      - if: env.JOB == 'gate_only'
+        run: python v2/gate.py
+      - if: env.JOB == 'publish'
+        run: python v2/publish.py
+      - if: env.JOB == 'results' || (github.event_name == 'schedule' && startsWith(github.event.schedule, '17'))
+        run: |
+          python v2/results.py
+          git add v2/results.json && git commit -qm "v2: results" && git pull -q --rebase && git push -q || echo "no new results"

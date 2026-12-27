@@ -1,0 +1,15 @@
+{
+  "trial_reels_on": false,
+  "page_posts_on": false,
+  "graduation": "SS_PERFORMANCE",
+  "trial_ramp": [[0, 2], [7, 3], [14, 5]],
+  "page_posts_per_day": 1,
+  "min_gap_hours": 3,
+  "hold_after_block_hours": 72,
+  "source_max_age_days": 45,
+  "approver": "Rowdy",
+  "approved_process_names": [],
+  "approved_client_names": [],
+  "brand_words": ["black arrow", "goblackarrow", "blackarrow"],
+  "client_words": ["paragon", "mobility auto", "restore surg", "sabeeh", "cushman", "gnarly host", "neuro concierge", "forma plastic", "rank one"]
+}
