@@ -30,5 +30,28 @@
         "support": "offer_terms"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "first_party_demonstration",
+    "disclosure": "Example workflow, illustrative, not a client account",
+    "claims": [
+      {
+        "text": "Example missed-call text-back message and reply sequence shown step by step",
+        "status": "illustrative"
+      },
+      {
+        "text": "Most service businesses take over an hour to respond to a new lead",
+        "status": "rewritten"
+      },
+      {
+        "text": "Replying within minutes closes far more of those leads before they go cold",
+        "status": "rewritten"
+      },
+      {
+        "text": "A day-before reminder text reduces no-shows",
+        "status": "qualified"
+      }
+    ]
   }
 ]

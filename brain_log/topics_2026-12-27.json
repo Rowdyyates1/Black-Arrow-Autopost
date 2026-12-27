@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "Full step-by-step demonstration of an automated missed-call-to-booked-job text sequence (illustrative), showing the exact message flow an owner can mirror this week",
+    "score": 88,
+    "rejected": [
+      "Appointment reminder / no-show sequence demo (high overlap with already-shipped two-text Cochrane-backed reminder script)",
+      "Referral tracking flow demonstration (lower core-pillar importance than speed-to-lead)",
+      "CRM lead-intake tagging demonstration (saturated framework space this cycle)"
+    ],
+    "category": "demonstrations_walkthroughs"
+  }
+]
