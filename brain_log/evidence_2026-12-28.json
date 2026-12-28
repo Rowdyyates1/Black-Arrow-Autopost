@@ -1,0 +1,17 @@
+[
+  {
+    "format": "reel",
+    "class": "informed_interpretation",
+    "disclosure": "The 5-minute response benchmark is a widely cited lead-response-management industry figure, not a Black Arrow client result.",
+    "claims": [
+      {
+        "text": "Answering a lead within 5 minutes roughly doubles close rate versus slower response times",
+        "status": "qualified"
+      },
+      {
+        "text": "A fast acknowledgment reply prevents lead drop-off while the full quote is still being prepared",
+        "status": "qualified"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "Contrarian POV: a fast, imperfect first reply beats a slow, polished one",
+    "score": 90,
+    "rejected": [
+      "Raise prices instead of chasing more leads (score 69, less concrete/actionable for capacity-unconstrained shops)",
+      "Fire your worst customers to grow revenue faster (score 59, harsher stance with weaker actionability and higher tone risk)",
+      "Marketing isn't the bottleneck, operations is (score 78, too close to the brand's existing core tagline to feel novel)"
+    ],
+    "category": "contrarian_pov"
+  }
+]
