@@ -28,5 +28,16 @@
       "The Three-Call Rule for quote follow-up (overlaps prior stop-trying-too-soon and three-tier quote posts)"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Contrarian POV: a bigger ad budget doesn't fix a leaky follow-up, it funds the leak faster, budget order over budget size",
+    "score": 90,
+    "rejected": [
+      "Reviews vs. reply speed contrarian stance (already shipped)",
+      "Branding spend vs. response speed stance (already shipped)",
+      "Retention vs. acquisition investment stance (overlaps heavily with existing win-back/reactivation posts)",
+      "Follow-up tone: dispatcher language vs. sales language POV"
+    ],
+    "category": "contrarian_pov"
   }
 ]

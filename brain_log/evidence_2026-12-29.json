@@ -51,5 +51,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "general_pattern",
+    "disclosure": "Response-time figures reflect widely cited lead-response-time industry benchmarks, not Black Arrow's own client data.",
+    "claims": [
+      {
+        "text": "Increasing ad spend without fixing a slow follow-up system wastes the added budget",
+        "status": "qualified"
+      },
+      {
+        "text": "About 17% of service businesses answer a lead within an hour",
+        "status": "qualified"
+      },
+      {
+        "text": "Replying within 5 minutes roughly doubles the close rate",
+        "status": "qualified"
+      }
+    ]
   }
 ]
