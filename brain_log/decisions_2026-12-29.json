@@ -166,5 +166,47 @@
     ],
     "chosen_format": "reel",
     "post_rationale": "Contrarian hooks perform well in this format, and funding ad spend before fixing follow-up is one of the most common failure patterns Black Arrow sees in service businesses. This is a direct brand POV the account hasn't staked plainly yet, distinct from prior speed-to-lead posts."
+  },
+  {
+    "timestamp": "2026-12-29T23:14:48.761210Z",
+    "category": "third_party_research",
+    "category_label": "Third-Party Research / Market Evidence",
+    "guidance": "Use a credible external study to explain why a capability matters. Qualified language: 'Research suggests...', 'The study found...'.",
+    "format_bias": "carousel",
+    "evidence_note": "Attribute the source. NEVER imply Black Arrow produced the result or achieves the same without evidence.",
+    "mode": "mix-balancing",
+    "reason": "Balancing the mix: 'Third-Party Research / Market Evidence' was the most under-served eligible category (target 7%, recent 3%).",
+    "confidence": 0.7,
+    "objective": "balanced",
+    "targets": {
+      "authority_frameworks": 0.15,
+      "education_informative": 0.15,
+      "demonstrations_walkthroughs": 0.1,
+      "news_industry": 0.08,
+      "third_party_research": 0.07,
+      "contrarian_pov": 0.05,
+      "offers_lead_magnets": 0.22,
+      "platform_promo": 0.12,
+      "objection_nurture": 0.06
+    },
+    "recent_distribution": {
+      "authority_frameworks": 0.167,
+      "education_informative": 0.133,
+      "demonstrations_walkthroughs": 0.1,
+      "news_industry": 0.067,
+      "third_party_research": 0.033,
+      "contrarian_pov": 0.067,
+      "offers_lead_magnets": 0.233,
+      "platform_promo": 0.133,
+      "objection_nurture": 0.067
+    },
+    "performance_scores": {},
+    "allocation_adjustment": null,
+    "unavailable_categories": [
+      "Verified Proof / Case Studies",
+      "Personal / Founder"
+    ],
+    "chosen_format": "carousel",
+    "post_rationale": "Carousels still lead B2B saves and depth, and BrightLocal's fresh 2026 20-review floor plus rising star-rating bar is an unclaimed third-party research angle distinct from the HBS revenue-per-star citation already shipped."
   }
 ]

@@ -39,5 +39,15 @@
       "Follow-up tone: dispatcher language vs. sales language POV"
     ],
     "category": "contrarian_pov"
+  },
+  {
+    "chosen": "BrightLocal's 2026 20-review floor and rising star-rating threshold as an unclaimed third-party research angle for why review volume (not just rating) matters",
+    "score": 89,
+    "rejected": [
+      "SMS channel-preference stats (46% texting vs 43% calling) - overlaps with prior texting/objection posts",
+      "Blazeo automated-vs-manual SLA response gap - already used in a prior speed-to-lead post",
+      "FCC SMS open/response rate figures - redundant with existing texting-preference coverage"
+    ],
+    "category": "third_party_research"
   }
 ]

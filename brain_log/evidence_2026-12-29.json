@@ -70,5 +70,32 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "third_party",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "47% of consumers won't consider a business with fewer than 20 reviews (BrightLocal, 2026 Local Consumer Review Survey)",
+        "status": "third_party"
+      },
+      {
+        "text": "68% now require 4+ stars to consider a business, up from 55% the prior year (BrightLocal, 2026)",
+        "status": "third_party"
+      },
+      {
+        "text": "77% of consumers will leave a review if a business simply asks (Podium research)",
+        "status": "third_party"
+      },
+      {
+        "text": "A low review count filters out leads before they ever reach out",
+        "status": "illustrative"
+      },
+      {
+        "text": "The platform includes automated review request collection",
+        "status": "verified"
+      }
+    ]
   }
 ]
