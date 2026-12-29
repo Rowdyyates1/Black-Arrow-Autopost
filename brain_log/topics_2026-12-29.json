@@ -8,5 +8,15 @@
       "Shop capacity buffer framework"
     ],
     "category": "authority_frameworks"
+  },
+  {
+    "chosen": "Feature the free Lead Response Audit with an unclaimed 'ghost leads' angle: leads that never got any reply at all, distinct from its prior by-source, time-of-day, and channel-match blind-spot framings.",
+    "score": 89,
+    "rejected": [
+      "Ad ROI Calculator channel-comparison angle (overlaps prior kill-or-scale framing, lower novelty)",
+      "Revenue Calculator new lever angle (tool already has 6 prior angles shipped, saturation risk)",
+      "Black Arrow OS reminder/task angle (tool already has 6 prior angles shipped, saturation risk)"
+    ],
+    "category": "offers_lead_magnets"
   }
 ]

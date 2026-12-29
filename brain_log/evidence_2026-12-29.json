@@ -13,5 +13,20 @@
         "status": "illustrative"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The free Lead Response Audit is a published tool at blackarrow.ltd/tools that reviews a business's lead response patterns.",
+        "status": "verified"
+      },
+      {
+        "text": "The audit can surface leads that received no reply at all, distinct from leads that simply got a slow reply.",
+        "status": "qualified"
+      }
+    ]
   }
 ]
