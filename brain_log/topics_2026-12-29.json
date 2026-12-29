@@ -1,0 +1,12 @@
+[
+  {
+    "chosen": "The Three-Question Automation Test: a prioritization framework for deciding what to automate first in a service business",
+    "score": 92,
+    "rejected": [
+      "Four-touch appointment lifecycle framework (confirm/remind/alert/follow)",
+      "Lead-intent three-doors classification model",
+      "Shop capacity buffer framework"
+    ],
+    "category": "authority_frameworks"
+  }
+]

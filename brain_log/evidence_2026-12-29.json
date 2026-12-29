@@ -1,0 +1,17 @@
+[
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "tasks that repeat daily, carry a real cost when delayed, and follow a fixed rule are the strongest automation candidates",
+        "status": "qualified"
+      },
+      {
+        "text": "missed-call response and appointment reminders fit all three criteria while price negotiation does not",
+        "status": "illustrative"
+      }
+    ]
+  }
+]
