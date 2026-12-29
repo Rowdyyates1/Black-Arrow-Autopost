@@ -28,5 +28,28 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "general_pattern",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Most owners ask for a referral once, right after the job, then never again",
+        "status": "qualified"
+      },
+      {
+        "text": "Satisfaction peaks at job completion, before the invoice",
+        "status": "qualified"
+      },
+      {
+        "text": "A 2-4 week follow-up catches customers after they've already seen the work hold up",
+        "status": "qualified"
+      },
+      {
+        "text": "An 11-month check-in lands before the next natural service need or a competitor ad",
+        "status": "qualified"
+      }
+    ]
   }
 ]

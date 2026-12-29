@@ -18,5 +18,15 @@
       "Black Arrow OS reminder/task angle (tool already has 6 prior angles shipped, saturation risk)"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "The Referral Window: a three-touch timing framework (completion, proof, anniversary) for asking service customers for referrals",
+    "score": 87,
+    "rejected": [
+      "The Quote Clock: expiration dates and cadence on quotes (too close to prior quoted-but-not-booked and four-part follow-up framework posts)",
+      "The Coverage Map: time-block audit of phone coverage gaps (overlaps prior Lead Response Audit time-of-day angle)",
+      "The Three-Call Rule for quote follow-up (overlaps prior stop-trying-too-soon and three-tier quote posts)"
+    ],
+    "category": "authority_frameworks"
   }
 ]
