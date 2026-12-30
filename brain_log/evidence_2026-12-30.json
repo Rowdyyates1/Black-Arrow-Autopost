@@ -17,5 +17,28 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Black Arrow's platform automatically texts back a caller the moment a call is missed, logging it inside the CRM",
+        "status": "verified"
+      },
+      {
+        "text": "Most callers who reach voicemail don't call back and move to the next business",
+        "status": "qualified"
+      },
+      {
+        "text": "14-day free trial, full platform access, no card needed, cancel anytime",
+        "status": "verified"
+      },
+      {
+        "text": "Referral deal: refer a business, when they subscribe you both get a free month, tracked automatically",
+        "status": "verified"
+      }
+    ]
   }
 ]

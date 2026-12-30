@@ -9,5 +9,15 @@
       "Three-tier quote presentation framework (already shipped)"
     ],
     "category": "education_informative"
+  },
+  {
+    "chosen": "Platform/Trial promo anchored on automated missed-call callback as the unclaimed feature fix for calls lost mid-job",
+    "score": 90,
+    "rejected": [
+      "CRM pipeline/deal board visual as trial anchor (weaker hook, less universal pain)",
+      "Two-way texting unified number as trial anchor (overlaps prior unified inbox trial post)",
+      "Appointment reminder/no-show reduction as trial anchor (overlaps prior no-show reminder script post)"
+    ],
+    "category": "platform_promo"
   }
 ]
