@@ -1,0 +1,21 @@
+[
+  {
+    "format": "reel",
+    "class": "general_pattern",
+    "disclosure": "General pattern observed in service-business call handling. No client-specific metrics cited.",
+    "claims": [
+      {
+        "text": "A default voicemail with no timeline or alternative prompts callers to hang up and call a competitor",
+        "status": "qualified"
+      },
+      {
+        "text": "A specific response-time promise and text option reduces caller drop-off",
+        "status": "illustrative"
+      },
+      {
+        "text": "A friend, not the owner, should test the greeting by calling in",
+        "status": "qualified"
+      }
+    ]
+  }
+]

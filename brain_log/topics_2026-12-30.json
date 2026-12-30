@@ -1,0 +1,13 @@
+[
+  {
+    "chosen": "Voicemail greeting script rewrite to stop callers from hanging up and dialing a competitor",
+    "score": 90,
+    "rejected": [
+      "Review-reply automation 3-part script (already shipped)",
+      "GBP Message button channel fragmentation (already shipped)",
+      "Two-text no-show reminder script with Cochrane figure (already shipped)",
+      "Three-tier quote presentation framework (already shipped)"
+    ],
+    "category": "education_informative"
+  }
+]
