@@ -8,5 +8,16 @@
       "Follow-Up Builder template-library angle (score 68, tool already carries five prior framings)"
     ],
     "category": "offers_lead_magnets"
+  },
+  {
+    "chosen": "Tool sprawl / consolidation: the hidden cost of juggling separate apps for texting, booking, reviews, and leads, replaced by the platform's all-in-one system, delivered as a reel Trial promo for cold reach",
+    "score": 85,
+    "rejected": [
+      "Two-way texting as an isolated pain (overlaps the unified-inbox angle already shipped)",
+      "Appointment reminders/no-show reduction via platform booking (overlaps existing no-show script demonstration)",
+      "CRM pipeline centralization as its own feature pitch (overlaps CRM-ops carousel themes)",
+      "Review collection as a standalone feature promo (less novel than the consolidation narrative)"
+    ],
+    "category": "platform_promo"
   }
 ]

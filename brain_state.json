@@ -2,11 +2,6 @@
   "history": [
     {
       "date": "2026-08-11",
-      "category": "offers_lead_magnets",
-      "format": "image"
-    },
-    {
-      "date": "2026-08-11",
       "category": "authority_frameworks",
       "format": "carousel"
     },
@@ -1999,6 +1994,11 @@
       "date": "2026-12-31",
       "category": "offers_lead_magnets",
       "format": "image"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "platform_promo",
+      "format": "reel"
     }
   ],
   "site_hash": "610fa7aed6f45592",

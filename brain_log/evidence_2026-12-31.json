@@ -13,5 +13,28 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "The platform combines CRM, unified inbox, two-way texting, booking, missed-call callback, review collection, win-backs, referral tracking, and revenue reporting in one place.",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, full access, no card needed, cancel anytime.",
+        "status": "verified"
+      },
+      {
+        "text": "Refer a business and when they subscribe, you both get a free month, tracked automatically.",
+        "status": "verified"
+      },
+      {
+        "text": "Juggling separate disconnected apps creates handoff points where leads go unanswered.",
+        "status": "general_pattern"
+      }
+    ]
   }
 ]
