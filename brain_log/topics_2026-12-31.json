@@ -19,5 +19,16 @@
       "Review collection as a standalone feature promo (less novel than the consolidation narrative)"
     ],
     "category": "platform_promo"
+  },
+  {
+    "chosen": "Google Business Profile's new Message button next to Call: fast reach for customers, but an unanswered one reads worse than no button at all",
+    "score": 89,
+    "rejected": [
+      "December 2026 core update recap (overlaps prior core-update-protocol post)",
+      "GBP 'Collected Info' auto-edit feature (already shipped in a prior post)",
+      "Seasonal Instagram Reels trends like Vlogmas or holiday recaps (off-brand, not relevant to elite B2B owners)",
+      "Facebook Messenger added as a GBP chat option (same bulletin, less actionable than the Message button itself)"
+    ],
+    "category": "news_industry"
   }
 ]

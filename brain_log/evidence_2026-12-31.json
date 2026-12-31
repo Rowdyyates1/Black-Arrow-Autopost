@@ -36,5 +36,28 @@
         "status": "general_pattern"
       }
     ]
+  },
+  {
+    "format": "reel",
+    "class": "third_party_research",
+    "disclosure": "Google Business Profile update, reported December 2026",
+    "claims": [
+      {
+        "text": "Google added a Message button next to Call on Business Profiles, on iPhone and Android",
+        "status": "verified"
+      },
+      {
+        "text": "The button only appears once chat is turned on, and opens WhatsApp or a regular text thread",
+        "status": "verified"
+      },
+      {
+        "text": "An unanswered message button reads worse to a customer than having no button at all",
+        "status": "qualified"
+      },
+      {
+        "text": "Routing every channel into one inbox and answering within minutes prevents this new channel from becoming another missed-lead gap",
+        "status": "illustrative"
+      }
+    ]
   }
 ]
