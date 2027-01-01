@@ -1,0 +1,29 @@
+[
+  {
+    "format": "image",
+    "class": null,
+    "disclosure": "",
+    "claims": [
+      {
+        "claim": "Holiday-closure leads sit unanswered in a queue until reopening.",
+        "class": "general_pattern",
+        "status": "asserted"
+      },
+      {
+        "claim": "Owners assume response is fast but rarely test it themselves.",
+        "class": "general_pattern",
+        "status": "asserted"
+      },
+      {
+        "claim": "The Lead Response Audit lets a business submit a real inquiry and time the reply.",
+        "class": "demonstration",
+        "status": "asserted"
+      },
+      {
+        "claim": "Slower response leads prospects to contact competitors instead.",
+        "class": "general_pattern",
+        "status": "rewritten"
+      }
+    ]
+  }
+]
