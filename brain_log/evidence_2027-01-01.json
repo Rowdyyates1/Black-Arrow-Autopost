@@ -44,5 +44,24 @@
         "status": "qualified"
       }
     ]
+  },
+  {
+    "format": "image",
+    "class": "verified_company_capability",
+    "disclosure": "Illustrative math example",
+    "claims": [
+      {
+        "text": "The Revenue Calculator is a free tool on blackarrow.ltd/tools with no signup or card required",
+        "status": "verified"
+      },
+      {
+        "text": "Revenue breaks down into leads, close rate, average ticket, and repeat-visit frequency",
+        "status": "verified"
+      },
+      {
+        "text": "Four simultaneous 10% lever gains compound to roughly 46% rather than 40%",
+        "status": "illustrative"
+      }
+    ]
   }
 ]
