@@ -25,5 +25,24 @@
         "status": "rewritten"
       }
     ]
+  },
+  {
+    "format": "carousel",
+    "class": "qualified_third_party_citation",
+    "disclosure": "Response-time claim reflects general findings from published lead-response research (e.g., Harvard Business Review, Drift) rather than a specific named study or percentage.",
+    "claims": [
+      {
+        "text": "Black Arrow organizes growth into four systems: acquisition, instant follow-up, CRM operations, and retention.",
+        "status": "verified"
+      },
+      {
+        "text": "Most service businesses take far longer than an hour to respond to a new lead, according to published research on lead response times.",
+        "status": "rewritten"
+      },
+      {
+        "text": "Most shops Black Arrow evaluates have acquisition running with little else automated.",
+        "status": "qualified"
+      }
+    ]
   }
 ]

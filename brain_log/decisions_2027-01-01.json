@@ -40,5 +40,47 @@
     ],
     "chosen_format": "image",
     "post_rationale": "Single-offer promo images book the fastest DM response, and the New Year reopening backlog is a fresh, unclaimed angle for the Lead Response Audit distinct from its prior by-source, time-of-day, channel-match, and ghost-leads framings."
+  },
+  {
+    "timestamp": "2027-01-01T21:33:23.807321Z",
+    "category": "authority_frameworks",
+    "category_label": "Authority / Frameworks",
+    "guidance": "Teach a repeatable framework or mental model a service-business owner can apply this week. Name the steps concretely. Premium and confident, never generic.",
+    "format_bias": "carousel",
+    "evidence_note": "Grounded in Black Arrow's method and general operating logic; no invented stats.",
+    "mode": "mix-balancing",
+    "reason": "Balancing the mix: 'Authority / Frameworks' was the most under-served eligible category (target 15%, recent 13%).",
+    "confidence": 0.7,
+    "objective": "balanced",
+    "targets": {
+      "authority_frameworks": 0.15,
+      "education_informative": 0.15,
+      "demonstrations_walkthroughs": 0.1,
+      "news_industry": 0.08,
+      "third_party_research": 0.07,
+      "contrarian_pov": 0.05,
+      "offers_lead_magnets": 0.22,
+      "platform_promo": 0.12,
+      "objection_nurture": 0.06
+    },
+    "recent_distribution": {
+      "authority_frameworks": 0.133,
+      "education_informative": 0.133,
+      "demonstrations_walkthroughs": 0.1,
+      "news_industry": 0.067,
+      "third_party_research": 0.067,
+      "contrarian_pov": 0.067,
+      "offers_lead_magnets": 0.233,
+      "platform_promo": 0.133,
+      "objection_nurture": 0.067
+    },
+    "performance_scores": {},
+    "allocation_adjustment": null,
+    "unavailable_categories": [
+      "Verified Proof / Case Studies",
+      "Personal / Founder"
+    ],
+    "chosen_format": "carousel",
+    "post_rationale": "Carousels currently lead B2B saves and depth, and teaching Black Arrow's own four-system model as a self-audit fills the under-served Authority/Frameworks slot with a genuinely unclaimed, on-brand diagnostic."
   }
 ]
