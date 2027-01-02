@@ -1,0 +1,21 @@
+[
+  {
+    "format": "reel",
+    "class": "verified_company_capability",
+    "disclosure": "",
+    "claims": [
+      {
+        "text": "Black Arrow sends a review request the moment a job is marked complete",
+        "status": "verified"
+      },
+      {
+        "text": "14-day free trial, full platform access, no card required, cancel anytime",
+        "status": "verified"
+      },
+      {
+        "text": "Satisfied customers don't leave a review unless asked at the right moment",
+        "status": "qualified"
+      }
+    ]
+  }
+]
